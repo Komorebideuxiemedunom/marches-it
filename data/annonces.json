@@ -1,4 +1,21 @@
 {
+ "26-115590": {
+  "id": "26-115590",
+  "objet": "Prestations de service de conception et de développement en mode Agile du système d’information du service de l’emploi, de la formation et de l’insertion professionnelles (SEFI).",
+  "acheteur": "Service de l'emploi, de la formation et de l'insertion professionnelles",
+  "departements": [
+   "75",
+   "987",
+   "988"
+  ],
+  "parution": "2026-11-30",
+  "limite": "2027-02-01T21:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115590",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-11-30"
+ },
  "26-115219": {
   "id": "26-115219",
   "objet": "Accord Cadre aménagement et équipement de salles de réunion en infrastructures et systèmes de visioconférence professionnels",
@@ -28,6 +45,112 @@
   "procedure": "Procédure Ouverte",
   "categorie": "web",
   "vu_le": "2026-11-29"
+ },
+ "26-115540": {
+  "id": "26-115540",
+  "objet": "GESTION et MAINTENANCE des SYSTEMES d'INFORMATION des COLLEGES PUBLICS de l'AVEYRON",
+  "acheteur": "DEPARTEMENT DE L'AVEYRON",
+  "departements": [
+   "12"
+  ],
+  "parution": "2026-11-29",
+  "limite": "2026-12-21T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115540",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-11-30"
+ },
+ "26-115582": {
+  "id": "26-115582",
+  "objet": "Conception, développement, intégration, maintenance et évolution de dispositifs numériques immersifs, interactifs et ludiques, appliqués aux technologies et aux métiers ferroviaires.",
+  "acheteur": "Association FERROCAMPUS",
+  "departements": [
+   "17"
+  ],
+  "parution": "2026-11-29",
+  "limite": "2027-01-07T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115582",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-11-30"
+ },
+ "26-115471": {
+  "id": "26-115471",
+  "objet": "Marché de prestations de conception, de réalisation, d'intégration, de migration, d'hébergement, d'exploitation et de maintenance d'applications web portant sur le site internet operadeparis.fr, la pl",
+  "acheteur": "Opéra national de Paris",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-11-29",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115471",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-11-30"
+ },
+ "26-115411": {
+  "id": "26-115411",
+  "objet": "Prestations externalisées de centre de services pour le Département de la Charente",
+  "acheteur": "Conseil Départemental de la Charente",
+  "departements": [
+   "16"
+  ],
+  "parution": "2026-11-29",
+  "limite": "2027-01-06T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115411",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-11-30"
+ },
+ "26-115570": {
+  "id": "26-115570",
+  "objet": "Accord-cadre relatif à la fourniture, installation et mise en service des valideurs d'open paiement et l'intégration avec le backoffice existant pour l'ensemble du réseau de SYTRAL Mobilités",
+  "acheteur": "SYTRAL Mobilités - TRANSPORT",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-11-29",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115570",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "materiel",
+  "vu_le": "2026-11-30"
+ },
+ "26-115522": {
+  "id": "26-115522",
+  "objet": "2026-104 - Acquisition, hébergement, infogérance et maintenance du Système d'Archivage Électronique (SAE) pour les Hôpitaux publics de l'Artois",
+  "acheteur": "Centre Hospitalier de Lens",
+  "departements": [
+   "62"
+  ],
+  "parution": "2026-11-29",
+  "limite": "2027-01-04T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115522",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-11-30"
+ },
+ "26-115505": {
+  "id": "26-115505",
+  "objet": "Assistance, maintenance, évolutions et hébergement de la solution SOLSTISS SOLSTISS III-AMEH",
+  "acheteur": "EPSILON",
+  "departements": [
+   "33",
+   "75"
+  ],
+  "parution": "2026-11-29",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115505",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-11-30"
  },
  "26-115107": {
   "id": "26-115107",
