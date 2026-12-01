@@ -1,4 +1,113 @@
 {
+ "26-116516": {
+  "id": "26-116516",
+  "objet": "Accord Cadre A Bons De Commande Smart Gtb (Hors Logiciel)",
+  "acheteur": "Ville de Roubaix",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2027-01-13T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116516",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-01"
+ },
+ "26-116375": {
+  "id": "26-116375",
+  "objet": "la tierce maintenance applicative, le maintien en conditions opérationnelles et de sécurité, le support, la supervision et la maintenance évolutive de la plateforme existante.",
+  "acheteur": "HAUTS-DE-FRANCE TOURISME",
+  "departements": [
+   "80",
+   "60",
+   "2",
+   "62",
+   "59"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2026-12-15T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116375",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-01"
+ },
+ "26-116209": {
+  "id": "26-116209",
+  "objet": "Marché de support, maintenance, évolutions et développements spécifiques pour la plateforme Ids Georchestra",
+  "acheteur": "Département de l'Isère",
+  "departements": [
+   "38"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2026-12-15T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116209",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-01"
+ },
+ "26-115747": {
+  "id": "26-115747",
+  "objet": "Marché d'assistance à maîtrise d'ouvrage pour l'exploitation et la gestion du réseau optique et des infrastructures de télécommunications",
+  "acheteur": "Communauté d'Agglomération Hérault Méditerranée",
+  "departements": [
+   "34"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2027-01-04T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115747",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-01"
+ },
+ "26-116318": {
+  "id": "26-116318",
+  "objet": "Migration iso fonctionnelle de la supervision Pcvue de l'usine d'épuration Rennes Beaurade",
+  "acheteur": "Rennes Métropole",
+  "departements": [
+   "35"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116318",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-01"
+ },
+ "26-116528": {
+  "id": "26-116528",
+  "objet": "Acquisition, mise en place et maintenance d'une solution logicielle de gestion de la facturation et de la relation abonnés /clientèle pour le service Eau et Assainissement",
+  "acheteur": "COM COM du Liancourtois Vallée Dorée",
+  "departements": [
+   "60"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2027-01-13T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116528",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-01"
+ },
+ "26-115604": {
+  "id": "26-115604",
+  "objet": "Maintenance et projets d’Évolution de l’application FORPREV",
+  "acheteur": "INRS CENTRE DE PARIS",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-01",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115604",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-01"
+ },
  "26-115590": {
   "id": "26-115590",
   "objet": "Prestations de service de conception et de développement en mode Agile du système d’information du service de l’emploi, de la formation et de l’insertion professionnelles (SEFI).",
