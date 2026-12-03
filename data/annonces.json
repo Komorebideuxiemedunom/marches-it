@@ -1,4 +1,253 @@
 {
+ "26-116335": {
+  "id": "26-116335",
+  "objet": "Déploiement du système de gestion technique centralisée des bâtiments communaux sur Internet Protocol",
+  "acheteur": "Ville d'Antibes (06)",
+  "departements": [
+   "6"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-18T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116335",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116529": {
+  "id": "26-116529",
+  "objet": "Système de gestion informatique centralisée des données issues d’une chaine de post production d’images et de sons et réalisations des prestations associées.",
+  "acheteur": "Centre nationale du cinéma",
+  "departements": [
+   "78"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-25T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116529",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116644": {
+  "id": "26-116644",
+  "objet": "Fourniture de services de téléphonie fixe pour l’Université Bretagne Sud",
+  "acheteur": "UNIVERSITE BRETAGNE SUD",
+  "departements": [
+   "56",
+   "22",
+   "35",
+   "29",
+   "75",
+   "44"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116644",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-03"
+ },
+ "26-116540": {
+  "id": "26-116540",
+  "objet": "Renouvellement des équipements informatiques - RELANCE",
+  "acheteur": "Aéroport de La Réunion Roland Garros (974)",
+  "departements": [
+   "974"
+  ],
+  "parution": "2026-12-03",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116540",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "materiel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116575": {
+  "id": "26-116575",
+  "objet": "Infrastructures de Vidéoprotection de la Ville de Marseille",
+  "acheteur": "Ville de Marseille",
+  "departements": [
+   "13"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-02-15T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116575",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-03"
+ },
+ "26-116659": {
+  "id": "26-116659",
+  "objet": "26F1194_CANNES AGENDA",
+  "acheteur": "Mairie de Cannes",
+  "departements": [
+   "6"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2026-12-22T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116659",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116053": {
+  "id": "26-116053",
+  "objet": "Dématérialisation des titres restaurant",
+  "acheteur": "TISSEO INGENIERIE",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-08T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116053",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116866": {
+  "id": "26-116866",
+  "objet": "Fourniture et renouvellement de matériels, logiciels, licences, abonnements et services associés pour l'infrastructure informatique et la cybersécurité, au fur et à mesure des beso",
+  "acheteur": "Reseau 31",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-06T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116866",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "cyber",
+  "vu_le": "2026-12-03"
+ },
+ "26-115999": {
+  "id": "26-115999",
+  "objet": "Fourniture et livraison d'équipements réseaux et de vidéoprotection avec maintenance et services associés",
+  "acheteur": "SDMIS",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-14T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115999",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-03"
+ },
+ "26-116694": {
+  "id": "26-116694",
+  "objet": "Acquisition de petit matériel informatique, jeux et consoles vidéos.",
+  "acheteur": "Dracénie Provence Verdon Agglomération",
+  "departements": [
+   "83"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-07T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116694",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116091": {
+  "id": "26-116091",
+  "objet": "Fourniture, déploiement et maintenance d'un logiciel de supervision des infrastructures de recharge pour véhicules électriques",
+  "acheteur": "Syndicat Intercommunal d'Énergies de Maine-et-Loire (Siéml)",
+  "departements": [
+   "49",
+   "29",
+   "44"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-08T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116091",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116914": {
+  "id": "26-116914",
+  "objet": "MISSION DE MAITRISE D'OEUVRE POUR L'EXTENSION DU CTA/CODIS/CRRA15 AVEC UNE NOUVELLE SALLE SERVEUR",
+  "acheteur": "Service Départemental d'Incendie et de Secours des Pyrénées-Orientales",
+  "departements": [
+   "66"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-14T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116914",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "infra",
+  "vu_le": "2026-12-03"
+ },
+ "26-116084": {
+  "id": "26-116084",
+  "objet": "TIERCE MAINTENANCE APPLICATIVE, EVOLUTIONS, HEBERGEMENT ET SERVICES IA/LLM DE L’APPLICATION INNOP’IA",
+  "acheteur": "CCI de Rouen Métropole",
+  "departements": [
+   "76"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116084",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-03"
+ },
+ "26-115863": {
+  "id": "26-115863",
+  "objet": "Abonnement Licences Suite logicielle Autodesk",
+  "acheteur": "CHU de Lille - ES du GHT HPGL",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2026-12-14T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115863",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
+ "26-116592": {
+  "id": "26-116592",
+  "objet": "Tierce maintenance applicative des sites internet Drupal Label Qualité FLE et Le Fil plurilingue",
+  "acheteur": "FRANCE EDUCATION INTERNATIONAL",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-11T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116592",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-03"
+ },
+ "26-116838": {
+  "id": "26-116838",
+  "objet": "FOURNITURE HEBERGEMENT ET MAINTENANCE DE LOGICIELS METIERS",
+  "acheteur": "MAIRIE DE MERVILLE",
+  "departements": [
+   "59",
+   "62"
+  ],
+  "parution": "2026-12-02",
+  "limite": "2027-01-04T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116838",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-03"
+ },
  "26-116516": {
   "id": "26-116516",
   "objet": "Accord Cadre A Bons De Commande Smart Gtb (Hors Logiciel)",
