@@ -1,4 +1,179 @@
 {
+ "26-117228": {
+  "id": "26-117228",
+  "objet": "MODERNISATION D'UNE INFRASTRUCTURE DE STOCKAGE, DE SAUVEGARDE ET DE REPRISE D'ACTIVITE",
+  "acheteur": "VILLE EU",
+  "departements": [
+   "76"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-15T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117228",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-04"
+ },
+ "26-116810": {
+  "id": "26-116810",
+  "objet": "Accord-cadre d'infogérance du système d'information et prestations connexes pour le compte de la Société Publique des Ecoles Marseillaises",
+  "acheteur": "Société publique des écoles marseillaises",
+  "departements": [
+   "13"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2026-12-21T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116810",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-04"
+ },
+ "26-116962": {
+  "id": "26-116962",
+  "objet": "BIPS 5_services de télécommunication",
+  "acheteur": "GCS e-Santé Bretagne",
+  "departements": [
+   "35",
+   "67",
+   "68",
+   "24",
+   "33",
+   "40",
+   "47",
+   "64",
+   "3"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-29T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116962",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-04"
+ },
+ "26-117194": {
+  "id": "26-117194",
+  "objet": "Tierce maintenance applicative du système d’information Geisha (contrôle des accès) du ministère des armées et des anciens combattants",
+  "acheteur": "BMAR Toulon",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-04",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117194",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-04"
+ },
+ "26-117002": {
+  "id": "26-117002",
+  "objet": "Infogérance",
+  "acheteur": "CCI Côte-d'Or Saône-et-Loire",
+  "departements": [
+   "21",
+   "71"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117002",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-04"
+ },
+ "26-117095": {
+  "id": "26-117095",
+  "objet": "Gestion et maintenance du référentiel multimodal régional de Nouvelle Aquitaine",
+  "acheteur": "Nouvelle Aquitaine Mobilités",
+  "departements": [
+   "33"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-13T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117095",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-04"
+ },
+ "26-116949": {
+  "id": "26-116949",
+  "objet": "l'approvisionnement et la rationalisation du portefeuille de logiciels avec mise à disposition d'une bibliothèque logicielle mutil-éditeurs",
+  "acheteur": "Seine et Yvelines Numérique",
+  "departements": [
+   "78",
+   "75"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116949",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117012": {
+  "id": "26-117012",
+  "objet": "FOURNITURE ET PRESTATIONS ASSOCIÉES DE PETITS MATÉRIELS INFORMATIQUES ET ACCESSOIRES POUR LE DÉPARTEMENT DES BOUCHES-DU-RHÔNE",
+  "acheteur": "Conseil départemental des Bouches-du-Rhône",
+  "departements": [
+   "13"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2026-12-14T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117012",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117211": {
+  "id": "26-117211",
+  "objet": "MODERNISATION D'UNE INFRASTRUCTURE DE STOCKAGE, DE SAUVEGARDE ET DE REPRISE D'ACTIVITE",
+  "acheteur": "VILLE EU",
+  "departements": [
+   "76"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-15T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117211",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-04"
+ },
+ "26-116804": {
+  "id": "26-116804",
+  "objet": "Refonte du système d'information Routes et Rivière (SIR) de la Direction des Infrastructures de Mobilité : Gestion des données de la route, gestion des données de la rivière, saisie sur le terrain, pr",
+  "acheteur": "Conseil Départemental de la Mayenne",
+  "departements": [
+   "53"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-12T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116804",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-04"
+ },
+ "26-117062": {
+  "id": "26-117062",
+  "objet": "CHANGEMENT ET MAINTENANCE DES LOGICIELS DE GTC - GDA DES BORNES ESCAMOTABLES DE LA VILLE DE QUIMPER",
+  "acheteur": "Ville de Quimper",
+  "departements": [
+   "29"
+  ],
+  "parution": "2026-12-04",
+  "limite": "2027-01-18T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117062",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
  "26-116335": {
   "id": "26-116335",
   "objet": "Déploiement du système de gestion technique centralisée des bâtiments communaux sur Internet Protocol",
@@ -78,6 +253,111 @@
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
   "vu_le": "2026-12-03"
+ },
+ "26-117124": {
+  "id": "26-117124",
+  "objet": "Licences Microsoft 365",
+  "acheteur": "Syndicat Mixte QUALYSE (79)",
+  "departements": [
+   "79"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117124",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117217": {
+  "id": "26-117217",
+  "objet": "ACHAT LICENCE MICROSOFT 365 Business Standard",
+  "acheteur": "CCAS de Grasse (06)",
+  "departements": [
+   "6"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117217",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117185": {
+  "id": "26-117185",
+  "objet": "FOURNITURES INFORMATIQUES, LOGICIELS, RÉSEAU, PIÈCES DÉTACHÉES ET PRESTATIONS ASSOCIÉES POUR LE CCAS DE GRASSE",
+  "acheteur": "CCAS de Grasse (06)",
+  "departements": [
+   "6"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117185",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117259": {
+  "id": "26-117259",
+  "objet": "Maintenance Et Extension D'Un Dispositif De Vidéoprotection, D'Un Réseau De Transmission Et Des Applicatifs Ip Associes",
+  "acheteur": "Mairie de Villemomble",
+  "departements": [
+   "93"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-08T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117259",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-04"
+ },
+ "26-117029": {
+  "id": "26-117029",
+  "objet": "Acquisition, hebergement et maintenance d'une solution métier de gestion de la petite enfance",
+  "acheteur": "C.C.A.S. De Grenoble",
+  "departements": [
+   "38"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117029",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117313": {
+  "id": "26-117313",
+  "objet": "Maintenance du logiciel OASIS",
+  "acheteur": "CNSMDP",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-05T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117313",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
+ },
+ "26-117426": {
+  "id": "26-117426",
+  "objet": "Gestion et maintenance d'un service de location longue et moyenne durée d'une flotte de vélos à assistance électrique et de vélos cargos mis à disposition par la Communauté de Communes",
+  "acheteur": "CC Estuaire et Sillon",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-03",
+  "limite": "2027-01-08T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117426",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-04"
  },
  "26-116659": {
   "id": "26-116659",
