@@ -1,4 +1,183 @@
 {
+ "26-117651": {
+  "id": "26-117651",
+  "objet": "Marché de mise en place, exploitation et maintenance d'un SOC externalisé 24 h/24 - 7 j/7",
+  "acheteur": "Rennes School of Business",
+  "departements": [
+   "35"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-05T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117651",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-06"
+ },
+ "26-117738": {
+  "id": "26-117738",
+  "objet": "Accord cadre à bon de commande pour la fourniture, installation et maintenance associée de matériels informatiques pour la Médiathèque de Soula",
+  "acheteur": "SEMSAMAR (973)",
+  "departements": [
+   "973"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-19T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117738",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117598": {
+  "id": "26-117598",
+  "objet": "Maintenance et acquisition de licences BO SAP et prestations de montée de version",
+  "acheteur": "Région Hauts-de-France",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2026-12-09T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117598",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117653": {
+  "id": "26-117653",
+  "objet": "Acquisition et livraison de matériels informatiques et bureautiques",
+  "acheteur": "Agglomération Roissy Pays de France",
+  "departements": [
+   "95"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-18T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117653",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117660": {
+  "id": "26-117660",
+  "objet": "Fourniture de solutions et équipements informatiques pour le compte des adhérents de CADI",
+  "acheteur": "Centrale d'Achats Durables et Innovants",
+  "departements": [
+   "974"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2026-12-18T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117660",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117475": {
+  "id": "26-117475",
+  "objet": "Maintenance de la plateforme de virtualisation VMware et prestations associées",
+  "acheteur": "Conseil Départemental de la Mayenne",
+  "departements": [
+   "53"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117475",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-06"
+ },
+ "26-117622": {
+  "id": "26-117622",
+  "objet": "Rénovation de la Gestion Technique Centralisée (GTC) des ouvrages de Foix, Saint-Béat-Lez et du paravalanche H2",
+  "acheteur": "Direction Interdépartementale des Routes du Sud-Ouest",
+  "departements": [
+   "9",
+   "12",
+   "31",
+   "33",
+   "40",
+   "65",
+   "66",
+   "81"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-13T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117622",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-06"
+ },
+ "26-117626": {
+  "id": "26-117626",
+  "objet": "Service informatique - Fourniture d'une infrastructure informative virtualisée et hyperconvergée et de prestations associées",
+  "acheteur": "SYDEC",
+  "departements": [
+   "40"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-05T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117626",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117557": {
+  "id": "26-117557",
+  "objet": "Réalisation de relevés à grand rendement du patrimoine routier sur l’ensemble du réseau routier national non concédé géré par la Direction des Routes d’Île-de-France (DIRIF)",
+  "acheteur": "Direction régionale et interdépartementale de l'Environnement, de l'Aménagement et des Transports d'Ile-de-France (DRIEAT-IF)",
+  "departements": [
+   "94",
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "93",
+   "95"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117557",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-06"
+ },
+ "26-117362": {
+  "id": "26-117362",
+  "objet": "Fourniture de services de télécommunications : interconnexion de sites, raccordement Internet et services opérés",
+  "acheteur": "Département de l'Eure",
+  "departements": [
+   "27"
+  ],
+  "parution": "2026-12-05",
+  "limite": "2026-12-24T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117362",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-06"
+ },
+ "26-117387": {
+  "id": "26-117387",
+  "objet": "MISSIONS DE RELEVÉS POUR LA NUMÉRISATION ET DE RÉALISATION DE MAQUETTES NUMÉRIQUES BIM 3D ET DE PLANS 2D DU PATRIMOINE IMMOBILIER ET FONCIER DU DÉPARTEMENT DU VAR POUR INTÉGRATION DANS LE LOGICIEL D'E",
+  "acheteur": "Département du Var",
+  "departements": [
+   "83"
+  ],
+  "parution": "2026-12-05",
+  "limite": "2027-01-15T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117387",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-06"
+ },
  "26-117228": {
   "id": "26-117228",
   "objet": "MODERNISATION D'UNE INFRASTRUCTURE DE STOCKAGE, DE SAUVEGARDE ET DE REPRISE D'ACTIVITE",
