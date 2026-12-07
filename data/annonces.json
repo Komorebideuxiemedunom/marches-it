@@ -1,4 +1,71 @@
 {
+ "26-118283": {
+  "id": "26-118283",
+  "objet": "Fourniture de services d'hébergement externalisé du système d'information, de maintien en conditions opérationnelles et d'infogérance des ressources associées",
+  "acheteur": "MAIRIE DE THANN",
+  "departements": [
+   "68"
+  ],
+  "parution": "2026-12-07",
+  "limite": "2027-02-08T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118283",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-07"
+ },
+ "26-118242": {
+  "id": "26-118242",
+  "objet": "Acquisition d'une solution de gestion pour l'Unad de Lille, maintenance et prestations associées",
+  "acheteur": "Chu de Lille - Es du Ght Hpgl",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-07",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118242",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-07"
+ },
+ "26-118202": {
+  "id": "26-118202",
+  "objet": "Mise en forme au format eCTD et de l’eSubmission en procédure nationale de demandes d’AMM, variations d’AMM, extensions d’AMM, PSUR ou tout autre dossier nécessitant un format e-CTD.",
+  "acheteur": "AGEPS DAEF",
+  "departements": [
+   "92",
+   "91",
+   "94",
+   "13",
+   "33",
+   "31",
+   "6",
+   "75"
+  ],
+  "parution": "2026-12-07",
+  "limite": "2027-01-12T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118202",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-07"
+ },
+ "26-118240": {
+  "id": "26-118240",
+  "objet": "Installation, location et maintenance de liens de type \"fibre noire\"",
+  "acheteur": "Cnfpt - Direction de l'achat public",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-07",
+  "limite": "2027-01-05T12:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118240",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-07"
+ },
  "26-117651": {
   "id": "26-117651",
   "objet": "Marché de mise en place, exploitation et maintenance d'un SOC externalisé 24 h/24 - 7 j/7",
@@ -147,6 +214,52 @@
   "procedure": "Procédure Ouverte",
   "categorie": "logiciel",
   "vu_le": "2026-12-06"
+ },
+ "26-117871": {
+  "id": "26-117871",
+  "objet": "Accord-cadre à bons de commande pour la fourniture de matériels informatiques et services de maintenance, ainsi que fourniture de logiciels, licences, abonnements et services informatiques associés.",
+  "acheteur": "Haras National du Pin",
+  "departements": [
+   "61"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-25T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117871",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-07"
+ },
+ "26-117787": {
+  "id": "26-117787",
+  "objet": "Le marché a pour objet la délivrance de services managés au profit du système d’information et de support aux utilisateurs de Santé publique France.",
+  "acheteur": "Agence nationale de santé publique - Santé publique France",
+  "departements": [
+   "75",
+   "94"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2027-01-19T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117787",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-07"
+ },
+ "26-117896": {
+  "id": "26-117896",
+  "objet": "Accord-cadre à bons de commande et à marchés subséquents relatif à l'accompagnement à l'automatisation des infrastructures informatiques",
+  "acheteur": "Conseil Départemental du Nord",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-06",
+  "limite": "2026-12-16T15:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117896",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-07"
  },
  "26-117362": {
   "id": "26-117362",
