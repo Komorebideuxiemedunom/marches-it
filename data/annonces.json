@@ -1,4 +1,140 @@
 {
+ "26-119239": {
+  "id": "26-119239",
+  "objet": "Mise en place d'une plateforme web départementale multi-sites et refonte du site internet institutionnel de la Creuse et du site internet Esprit Creuse",
+  "acheteur": "Conseil Departemental De La Creuse",
+  "departements": [
+   "23"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-21T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119239",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-09"
+ },
+ "26-118597": {
+  "id": "26-118597",
+  "objet": "Mise à disposition d’un système de production, gestion et publication de métadonnées central en EAD (le catalogue collectif Calames)",
+  "acheteur": "ABES",
+  "departements": [
+   "34"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-02-08T17:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118597",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-09"
+ },
+ "26-119050": {
+  "id": "26-119050",
+  "objet": "Location et maintenance de photocopieurs numériques pour les écoles et l'administration (MARCHÉ N° 26PA011)",
+  "acheteur": "COMMUNE DE SAINT-JOSEPH - Service de la Commande Publique",
+  "departements": [
+   "974"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-15T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119050",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-09"
+ },
+ "26-118229": {
+  "id": "26-118229",
+  "objet": "Renouvellement du réseau VPN et de l'évasion Internet sécurisée en coeur de réseau",
+  "acheteur": "Chambre rég. agriculture de Normandie",
+  "departements": [
+   "14",
+   "50"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-20T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118229",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-09"
+ },
+ "26-118497": {
+  "id": "26-118497",
+  "objet": "Prestation de service de téléphonie- infogérance informatique -liens internet pour le GRETA Poitou Charentes dont le lycée Nelson Mandela est l'établissement support. Départements du 16,17,79 et",
+  "acheteur": "Lycée Nelson MANDELA",
+  "departements": [
+   "86"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-12T07:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118497",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-09"
+ },
+ "26-118530": {
+  "id": "26-118530",
+  "objet": "FOURNITURE, MISE EN OEUVRE ET EXPLOITATION D'UNE PLATEFORME DE VEILLE REGLEMENTAIRE EN MODE SAAS",
+  "acheteur": "ACTION LOGEMENT SERVICES",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118530",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-09"
+ },
+ "26-118591": {
+  "id": "26-118591",
+  "objet": "DTEM2026-299AO_MaintEqptRestau",
+  "acheteur": "CHU ANGERS",
+  "departements": [
+   "49"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-12T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118591",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-09"
+ },
+ "26-118622": {
+  "id": "26-118622",
+  "objet": "Prestations informatiques pour CentraleSupélec et sa filiale CentraleSupélec Digital Lab",
+  "acheteur": "CENTRALESUPELEC",
+  "departements": [
+   "91"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-14T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118622",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-09"
+ },
+ "26-119032": {
+  "id": "26-119032",
+  "objet": "Fourniture, hébergement et maintenance d'un système de gestion du patrimoine de contenants de pré-collecte de déchets, de la relation usagers, matériels et prestations associés",
+  "acheteur": "Saint-Etienne Métropole",
+  "departements": [
+   "42"
+  ],
+  "parution": "2026-12-09",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119032",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-09"
+ },
  "26-118084": {
   "id": "26-118084",
   "objet": "Conception et développement d'une solution de simulation pédagogique de centre de sciage permettant de reproduire les principales fonctions associées au Canter et à la scie de reprise ou déligneuse",
