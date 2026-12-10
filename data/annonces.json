@@ -1,4 +1,124 @@
 {
+ "26-118886": {
+  "id": "26-118886",
+  "objet": "Installation d'un réseau privé 5G couvrant la Pointe Des Grives",
+  "acheteur": "GPMLM",
+  "departements": [
+   "972"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2027-02-01T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118886",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-10"
+ },
+ "26-119654": {
+  "id": "26-119654",
+  "objet": "Acquisition D'Une Plateforme Web De Mise En Relation Des Employeurs Avec Des Demandeurs D'Emploi",
+  "acheteur": "Euro-Métropole de Metz",
+  "departements": [
+   "57"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119654",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-10"
+ },
+ "26-119640": {
+  "id": "26-119640",
+  "objet": "Renouvellement, exploitation et maintenance des solutions de comptage piétons et cycles du Parc de la Tête d'Or",
+  "acheteur": "Ville de Lyon",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2027-01-11T09:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119640",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-10"
+ },
+ "26-119009": {
+  "id": "26-119009",
+  "objet": "Mise à disposition d'articles de presse écrite française en format électronique permettant la réalisation de produits documentaires et de veille documentaire : presse régionale et nationale",
+  "acheteur": "Métropole européenne de Lille",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2027-01-15T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119009",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-10"
+ },
+ "26-119041": {
+  "id": "26-119041",
+  "objet": "Maintenance et acquisition de licences BO SAP et prestations de montée de version",
+  "acheteur": "Région Hauts-de-France",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2026-12-15T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119041",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-10"
+ },
+ "26-118931": {
+  "id": "26-118931",
+  "objet": "Accord-cadre mono-attributaire à bons de commande et à marchés subséquents pour la fourniture et le déploiement d'une solution logicielle et sa maintenance permettant de gérer la facturation, la re...",
+  "acheteur": "NOREADE SIDEN-SIAN",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-10",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118931",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-10"
+ },
+ "26-118848": {
+  "id": "26-118848",
+  "objet": "Supervision et aide à l'automatisation",
+  "acheteur": "CDC Informatique",
+  "departements": [
+   "92"
+  ],
+  "parution": "2026-12-10",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118848",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-10"
+ },
+ "26-118856": {
+  "id": "26-118856",
+  "objet": "Marché d'abonnement à des ressources numériques pour la médiathèque numérique de Versailles Grand Parc et ses portails externalisés (5 lots)",
+  "acheteur": "Versailles Grand Parc",
+  "departements": [
+   "78"
+  ],
+  "parution": "2026-12-10",
+  "limite": "2027-01-20T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118856",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-10"
+ },
  "26-119239": {
   "id": "26-119239",
   "objet": "Mise en place d'une plateforme web départementale multi-sites et refonte du site internet institutionnel de la Creuse et du site internet Esprit Creuse",
