@@ -1,4 +1,117 @@
 {
+ "26-119267": {
+  "id": "26-119267",
+  "objet": "REALISATION ET LA MAINTENANCE D'UN DISPOSITIF DE MISE A DISPOSITION TEMPORAIRE DE MATERIELS INFORMATIQUES ET DE COMMUNICATION PERMETTANT DE REPONDRE A L'URGENCE - AVEC OPTION D'ACHAT, SAFE DEVICES",
+  "acheteur": "Association Pleiades",
+  "departements": [
+   "51",
+   "54",
+   "57",
+   "67",
+   "68"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119267",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-11"
+ },
+ "26-119309": {
+  "id": "26-119309",
+  "objet": "Maintenance des solutions Fortinet et Stormshield et prestations associées",
+  "acheteur": "Conseil Départemental de la Mayenne",
+  "departements": [
+   "53"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-12T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119309",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-11"
+ },
+ "26-119403": {
+  "id": "26-119403",
+  "objet": "MAINTENANCE ET ASSISTANCE A L'EXPLOITATION DU RESEAU RADIO A LA NORME TETRA",
+  "acheteur": "Bordeaux Métropole",
+  "departements": [
+   "33"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119403",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-11"
+ },
+ "26-119435": {
+  "id": "26-119435",
+  "objet": "Déploiement et maintenance d'un système d'aide à la gestion du trafic (SAGT)",
+  "acheteur": "Collectivité européenne d Alsace",
+  "departements": [
+   "67",
+   "68"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-18T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119435",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-11"
+ },
+ "26-120157": {
+  "id": "26-120157",
+  "objet": "Prestation d’expertise « développement web FullStack Angular/Python » sur le site CSTB de Champs-sur-Marne",
+  "acheteur": "CSTB.",
+  "departements": [
+   "77"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120157",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-11"
+ },
+ "26-120178": {
+  "id": "26-120178",
+  "objet": "Fourniture et pose de menuiseries acoustiques en aluminium et en bois à Saint-Cloud",
+  "acheteur": "DRIEA IF",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120178",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-11"
+ },
+ "26-119974": {
+  "id": "26-119974",
+  "objet": "Opérations de maintenance pour le maintien en condition opérationnelle et de développement de notre système de supervision des automatismes composé du logiciel Panorama E²et des bases de données SQL.",
+  "acheteur": "INRAE Centre Clermont Auvergne Rhône Alpes",
+  "departements": [
+   "3",
+   "15",
+   "63"
+  ],
+  "parution": "2026-12-11",
+  "limite": "2027-01-08T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119974",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-11"
+ },
  "26-118886": {
   "id": "26-118886",
   "objet": "Installation d'un réseau privé 5G couvrant la Pointe Des Grives",
