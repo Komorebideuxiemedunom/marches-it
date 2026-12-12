@@ -1,4 +1,126 @@
 {
+ "26-119581": {
+  "id": "26-119581",
+  "objet": "Accord-cadre composite mono-attributaire portant sur la fourniture, la mise en oeuvre et la tierce maintenance applicative d'une solution de marketing multicanal",
+  "acheteur": "AUDENCIA EESC",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-12",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119581",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-12"
+ },
+ "26-119764": {
+  "id": "26-119764",
+  "objet": "Prestation de conception et réalisation de podcast pour le compte du département des Hauts-de-Seine",
+  "acheteur": "Département des Hauts-de-Seine",
+  "departements": [
+   "92"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-19T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119764",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-12"
+ },
+ "26-119670": {
+  "id": "26-119670",
+  "objet": "Index numérique responsable_audits et formations",
+  "acheteur": "AUVERGNE RHONE ALPES TOURISME",
+  "departements": [
+   "69",
+   "63"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-18T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119670",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-12"
+ },
+ "26-119783": {
+  "id": "26-119783",
+  "objet": "NEO3",
+  "acheteur": "Ministere de l'intérieur et des outres mers",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-03-15T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119783",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-12"
+ },
+ "26-119714": {
+  "id": "26-119714",
+  "objet": "Acquisition, mise en oeuvre, hébergement et maintenance d'une solution en SaaS de gestion de la dette",
+  "acheteur": "Région Occitanie",
+  "departements": [
+   "31",
+   "34"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-21T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119714",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-12"
+ },
+ "26-119633": {
+  "id": "26-119633",
+  "objet": "Prestations d’ingénierie informatique pour la qualification des applications examens et concours",
+  "acheteur": "RECT- 35",
+  "departements": [
+   "35"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-20T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119633",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-12"
+ },
+ "26-119579": {
+  "id": "26-119579",
+  "objet": "Infogérance et cybersécurité du système d'information",
+  "acheteur": "Ville de Fontenay-aux-Roses",
+  "departements": [
+   "92"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-19T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119579",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "cyber",
+  "vu_le": "2026-12-12"
+ },
+ "26-119782": {
+  "id": "26-119782",
+  "objet": "Assistance à la maitrise d’ouvrage pour la conception / réalisation et le déploiement des systèmes d’information de transformation numérique de l’ANRU",
+  "acheteur": "ANRU.",
+  "departements": [
+   "93"
+  ],
+  "parution": "2026-12-12",
+  "limite": "2027-01-15T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119782",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-12"
+ },
  "26-119267": {
   "id": "26-119267",
   "objet": "REALISATION ET LA MAINTENANCE D'UN DISPOSITIF DE MISE A DISPOSITION TEMPORAIRE DE MATERIELS INFORMATIQUES ET DE COMMUNICATION PERMETTANT DE REPONDRE A L'URGENCE - AVEC OPTION D'ACHAT, SAFE DEVICES",
