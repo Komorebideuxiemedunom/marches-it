@@ -1,4 +1,147 @@
 {
+ "26-120069": {
+  "id": "26-120069",
+  "objet": "Fourniture et installation d’écrans et de systèmes de visioconférence pour les établissements du CSTB",
+  "acheteur": "CSTB.",
+  "departements": [
+   "77"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2027-01-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120069",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-13"
+ },
+ "26-119994": {
+  "id": "26-119994",
+  "objet": "Accord-cadre de prestations de modération des réseaux sociaux de l'EPMO-VGE",
+  "acheteur": "Ets public Musées Orsay et Orangerie",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119994",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-13"
+ },
+ "26-120309": {
+  "id": "26-120309",
+  "objet": "ACCORD-CADRE RELATIF AU CONTRAT MULTISERVICES CMS-7",
+  "acheteur": "EPMQB",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2026-12-17T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120309",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-13"
+ },
+ "26-120154": {
+  "id": "26-120154",
+  "objet": "Supervision et aide à l'automatisation",
+  "acheteur": "CDC Informatique",
+  "departements": [
+   "92"
+  ],
+  "parution": "2026-12-13",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120154",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-13"
+ },
+ "26-120208": {
+  "id": "26-120208",
+  "objet": "Acquisition de Ressources numériques, de Manuels scolaires numériques et papier, et d'un Métaplayer agrégateur et distributeur de ressources pour la Région Île-de-France",
+  "acheteur": "Région Ile de France",
+  "departements": [
+   "93",
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "94",
+   "95"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2026-12-18T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120208",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-13"
+ },
+ "26-120118": {
+  "id": "26-120118",
+  "objet": "Acquisition de licences de la solution Google Workspace et prestations associées pour ESCP Business School",
+  "acheteur": "Tribunal de Paris",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2027-01-11T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120118",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-13"
+ },
+ "26-120229": {
+  "id": "26-120229",
+  "objet": "Marché de services d'infogérance systèmes et réseaux et d'exploitation des installations informatiques événementielles",
+  "acheteur": "SPL DU CARREAU DU TEMPLE",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2026-12-30T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120229",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-13"
+ },
+ "26-120278": {
+  "id": "26-120278",
+  "objet": "AOO SIE",
+  "acheteur": "Ministère de l'Intérieur",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120278",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-13"
+ },
+ "26-119914": {
+  "id": "26-119914",
+  "objet": "Accord cadre ayant pour objet l'assistance à la maîtrise d'oeuvre du système d'information départemental",
+  "acheteur": "Département du Var",
+  "departements": [
+   "83"
+  ],
+  "parution": "2026-12-13",
+  "limite": "2027-01-25T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119914",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-13"
+ },
  "26-119581": {
   "id": "26-119581",
   "objet": "Accord-cadre composite mono-attributaire portant sur la fourniture, la mise en oeuvre et la tierce maintenance applicative d'une solution de marketing multicanal",
