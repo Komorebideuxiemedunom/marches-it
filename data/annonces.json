@@ -1,4 +1,82 @@
 {
+ "26-120324": {
+  "id": "26-120324",
+  "objet": "Contrôle qualité indépendant des livrables logiciels du programme HORUS, phases 3 et 4",
+  "acheteur": "CRPNPAC, Caisse de Retraite du Personnel Navigant Professionnel de l'Aéronautique Civile",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-14",
+  "limite": "2027-01-11T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120324",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-14"
+ },
+ "26-120730": {
+  "id": "26-120730",
+  "objet": "Maintenance-Hébergement-Assistance FME",
+  "acheteur": "SYDESL",
+  "departements": [
+   "71"
+  ],
+  "parution": "2026-12-14",
+  "limite": "2027-01-11T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120730",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-14"
+ },
+ "26-120679": {
+  "id": "26-120679",
+  "objet": "Infogérance et développement de l'outil Animaux Bio de l'Institut national de l'origine et de la qualité (INAO).",
+  "acheteur": "Institut national de l'origine et de la qualité",
+  "departements": [
+   "93"
+  ],
+  "parution": "2026-12-14",
+  "limite": "2027-01-27T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120679",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-14"
+ },
+ "26-120690": {
+  "id": "26-120690",
+  "objet": "Achat de serveurs et prestations associées",
+  "acheteur": "HAUTE-GARONNE INGENIERIE - ATD",
+  "departements": [
+   "31",
+   "95",
+   "65",
+   "34"
+  ],
+  "parution": "2026-12-14",
+  "limite": "2027-01-20T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120690",
+  "type": "Fournitures",
+  "procedure": "Procédure Adaptée",
+  "categorie": "infra",
+  "vu_le": "2026-12-14"
+ },
+ "26-120379": {
+  "id": "26-120379",
+  "objet": "Prestations d'expertise scientifique, de diagnostic patrimonial et d'assistance à la conception muséographique et numérique pour la préfiguration d'un centre d'interprétation et de valorisation du pat",
+  "acheteur": "Ville de Bordeaux",
+  "departements": [
+   "33"
+  ],
+  "parution": "2026-12-14",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120379",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-14"
+ },
  "26-120069": {
   "id": "26-120069",
   "objet": "Fourniture et installation d’écrans et de systèmes de visioconférence pour les établissements du CSTB",
