@@ -1,4 +1,144 @@
 {
+ "26-120368": {
+  "id": "26-120368",
+  "objet": "Accord-cadre mono-attributaire à bons de commande relatif aux prestations de fourniture et d’analyse vidéos sur le réseau de la DIR Nord-Ouest",
+  "acheteur": "DIR Nord-Ouest",
+  "departements": [
+   "76",
+   "14",
+   "27",
+   "80",
+   "50",
+   "28",
+   "37",
+   "61",
+   "41"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120368",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-16"
+ },
+ "26-120434": {
+  "id": "26-120434",
+  "objet": "Maintenance du parc de dosimètres, bornes de lecture et licences informatiques APVL",
+  "acheteur": "CHU de Lille - ES du GHT HPGL",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-15T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120434",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-16"
+ },
+ "26-120974": {
+  "id": "26-120974",
+  "objet": "Mission d'assistance à maîtrise d'ouvrage pour la refonte de l'architecture de l'infrastructure informatique du Siéml (49)",
+  "acheteur": "Syndicat Intercommunal d'Énergies de Maine-et-Loire (Siéml)",
+  "departements": [
+   "49"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120974",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-16"
+ },
+ "26-121178": {
+  "id": "26-121178",
+  "objet": "Prestation d'un SOC externalisé",
+  "acheteur": "SMICA",
+  "departements": [
+   "12"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-11T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121178",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-16"
+ },
+ "26-120373": {
+  "id": "26-120373",
+  "objet": "FOURNITURE ET REPARATION DE MODEMS DE TRANSMISSION POUR LE PILOTAGE DE CARREFOURS A FEUX ET BORNES ESCAMOTABLES",
+  "acheteur": "LIMOGES METROPOLE - Communauté urbaine",
+  "departements": [
+   "87"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-18T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120373",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-16"
+ },
+ "26-120361": {
+  "id": "26-120361",
+  "objet": "Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)",
+  "acheteur": "OPCO SANTE",
+  "departements": [
+   "13",
+   "31",
+   "33",
+   "69",
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2026-12-18T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120361",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "cyber",
+  "vu_le": "2026-12-16"
+ },
+ "26-120416": {
+  "id": "26-120416",
+  "objet": "Mission d’assistance à maîtrise d’ouvrage pour l’autonomie numérique des Manufactures Nationales",
+  "acheteur": "MN-S&MN",
+  "departements": [
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "93",
+   "94",
+   "95"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-14T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120416",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-16"
+ },
+ "26-121112": {
+  "id": "26-121112",
+  "objet": "Applications, logiciels & solutions d’IA - Abonnements & licences",
+  "acheteur": "Communauté de communes Pont-Audemer Val de Risle",
+  "departements": [
+   "27"
+  ],
+  "parution": "2026-12-15",
+  "limite": "2027-01-25T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121112",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-16"
+ },
  "26-120324": {
   "id": "26-120324",
   "objet": "Contrôle qualité indépendant des livrables logiciels du programme HORUS, phases 3 et 4",
