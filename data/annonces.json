@@ -1,4 +1,66 @@
 {
+ "26-121468": {
+  "id": "26-121468",
+  "objet": "Prestations de formation bureautique et numérique (E-Learning)",
+  "acheteur": "ENSAM",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-16",
+  "limite": "2027-01-20T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121468",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-16"
+ },
+ "26-120979": {
+  "id": "26-120979",
+  "objet": "Accord-cadre pour l'audit des pylônes",
+  "acheteur": "DID Cayenne",
+  "departements": [
+   "973",
+   "972",
+   "971"
+  ],
+  "parution": "2026-12-16",
+  "limite": "2027-02-04T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120979",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-16"
+ },
+ "26-121558": {
+  "id": "26-121558",
+  "objet": "La présente consultation a pour objet la fourniture de prestations de Cybersécurité pour MOSELLE FIBRE, qui agit en tant que Centrale d'Achat pour ses adhérents. Le périmètre de base du marché conc...",
+  "acheteur": "MOSELLE FIBRE",
+  "departements": [
+   "57"
+  ],
+  "parution": "2026-12-16",
+  "limite": "2027-01-13T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121558",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "cyber",
+  "vu_le": "2026-12-16"
+ },
+ "26-121698": {
+  "id": "26-121698",
+  "objet": "Fourniture d'une solution de téléphonie mobile pour la Chambre D'agriculture Région Corse",
+  "acheteur": "Casa di l'Agricultura Corsa",
+  "departements": [
+   "20A"
+  ],
+  "parution": "2026-12-16",
+  "limite": "2027-01-22T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121698",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-16"
+ },
  "26-120368": {
   "id": "26-120368",
   "objet": "Accord-cadre mono-attributaire à bons de commande relatif aux prestations de fourniture et d’analyse vidéos sur le réseau de la DIR Nord-Ouest",
