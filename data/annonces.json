@@ -1,4 +1,288 @@
 {
+ "26-121273": {
+  "id": "26-121273",
+  "objet": "Mise à disposition d’un Environnement Collaboratif Sécurisé (ECS) en mode SaaS pour le Groupe Caisse des Dépôts",
+  "acheteur": "Caisse des dépôts",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-21T11:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121273",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
+ "26-121501": {
+  "id": "26-121501",
+  "objet": "Fourniture de solutions anti-malware, anti-spam et prestations associées",
+  "acheteur": "Ministère de l'éducation nationale",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-19T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121501",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
+ "26-121439": {
+  "id": "26-121439",
+  "objet": "Acquisition de Ressources numériques, de Manuels scolaires numériques et papier, et d'un Métaplayer agrégateur et distributeur de ressources pour la Région Île-de-France",
+  "acheteur": "Région Ile de France",
+  "departements": [
+   "93",
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "94",
+   "95"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-14T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121439",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
+ },
+ "26-121263": {
+  "id": "26-121263",
+  "objet": "Fourniture, maintenance et prestations associées d'un outil Digital Asset Management (DAM)",
+  "acheteur": "REGION CENTRE VAL DE LOIRE",
+  "departements": [
+   "45"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-19T11:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121263",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
+ },
+ "26-121044": {
+  "id": "26-121044",
+  "objet": "FOURNITURE, DEPLOIEMENT, EVOLUTION ET MAINTENANCE DES SOLUTIONS DE TELEPHONIE IP MITEL",
+  "acheteur": "Conseil départemental du Gard",
+  "departements": [
+   "30"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-20T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121044",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-17"
+ },
+ "26-120777": {
+  "id": "26-120777",
+  "objet": "PRESTATION DE FOURNITURE D’EQUIPEMENTS ET DE SERVICES ASSOCIES PERMETTANT DE REPONDRE AUX BESOINS DU CENTRE DE CRISE ET DE SOUTIEN (CDCS) DU MEAE EN MATIERE DE MOYENS DE COMMUNICATION RADIO",
+  "acheteur": "Ministère de l'Europe et des affaires étrangères",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-04T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120777",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-17"
+ },
+ "26-121240": {
+  "id": "26-121240",
+  "objet": "Fourniture et livraison d’accastillage pour la Direction de la Mer et du Littoral et pour le Bataillon des Marins Pompiers de la Ville de Marseille",
+  "acheteur": "Ville de Marseille",
+  "departements": [
+   "13"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-29T09:58",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121240",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
+ "26-120619": {
+  "id": "26-120619",
+  "objet": "Marché de maintenance applicative du Registre National des Véhicules (RNV)",
+  "acheteur": "Ets Public Securité ferroviaire",
+  "departements": [
+   "80"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-02-15T07:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120619",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
+ },
+ "26-121210": {
+  "id": "26-121210",
+  "objet": "Infrastructures de téléphonie - Services de télécommunications",
+  "acheteur": "Maire de Montivilliers",
+  "departements": [
+   "76"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-27T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121210",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-17"
+ },
+ "26-121400": {
+  "id": "26-121400",
+  "objet": "PRESTATIONS DE MAINTANCE DES EQUIPEMENTS DE RESAUX POUR L’UNVIERSITE DE LORRAINE",
+  "acheteur": "Université de Lorraine",
+  "departements": [
+   "54",
+   "57"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-25T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121400",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-17"
+ },
+ "26-121867": {
+  "id": "26-121867",
+  "objet": "Prestations d'assistance, de maintenance corrective et évolutive et d'hébergement pour la solution libre Jems",
+  "acheteur": "Conseil régional Auvergne-Rhône-Alpes",
+  "departements": [
+   "69",
+   "74",
+   "73",
+   "63"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-19T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121867",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
+ },
+ "26-120720": {
+  "id": "26-120720",
+  "objet": "Fourniture et livraison de matériels informatiques et bureautiques",
+  "acheteur": "Ville de Gujan-Mestras",
+  "departements": [
+   "33"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-25T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120720",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-17"
+ },
+ "26-120640": {
+  "id": "26-120640",
+  "objet": "EXPLOITATION D’UN SERVICE MULTIMÉDIA DESTINÉ AUX PATIENTS ET RÉSIDENTS (TÉLÉVISION, TÉLÉPHONIE ET INTERNET) AU CENTRE HOSPITALIER DE DOUAI",
+  "acheteur": "HOPITAL DE DOUAI",
+  "departements": [
+   "59",
+   "62"
+  ],
+  "parution": "2026-12-17",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120640",
+  "type": "Services",
+  "procedure": "Procédure NC",
+  "categorie": "telecom",
+  "vu_le": "2026-12-17"
+ },
+ "26-121925": {
+  "id": "26-121925",
+  "objet": "Fourniture, mise en oeuvre, sécurisation, accompagnement et support de la solution Google Workspace en place à la Ville de Crépy-en-Valois",
+  "acheteur": "Ville de Crépy-en-Valois",
+  "departements": [
+   "60"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-21T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121925",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
+ },
+ "26-121344": {
+  "id": "26-121344",
+  "objet": "Système de billetterie Brest Arena",
+  "acheteur": "Brest en vue SEM",
+  "departements": [
+   "29"
+  ],
+  "parution": "2026-12-17",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121344",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
+ "26-121981": {
+  "id": "26-121981",
+  "objet": "Marché de Fourniture et installation de matériel informatique pour la médiathèque municipale de Chatillon le Duc (25870)",
+  "acheteur": "COMMUNE DE CHATILLON LE DUC",
+  "departements": [
+   "25"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121981",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-17"
+ },
+ "26-120494": {
+  "id": "26-120494",
+  "objet": "Abonnement Licences Suite logicielle Autodesk",
+  "acheteur": "CHU de Lille - ES du GHT HPGL",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2026-12-16T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120494",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
+ "26-121497": {
+  "id": "26-121497",
+  "objet": "Déploiement d’un système intégré de gestion du transport, de la flotte (TMS/FMS) et de gestion des pesées",
+  "acheteur": "TRIFYL",
+  "departements": [
+   "81",
+   "31",
+   "34"
+  ],
+  "parution": "2026-12-17",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121497",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-17"
+ },
  "26-121468": {
   "id": "26-121468",
   "objet": "Prestations de formation bureautique et numérique (E-Learning)",
@@ -60,6 +344,21 @@
   "procedure": "Procédure Ouverte",
   "categorie": "telecom",
   "vu_le": "2026-12-16"
+ },
+ "26-121827": {
+  "id": "26-121827",
+  "objet": "Tierce maintenance applicative (TMA), tierce maintenance évolutive (TME) et prestations associées relatives à l’usine à sites de HGI développée à partir du CMS open source « AMETYS »",
+  "acheteur": "HAUTE-GARONNE INGENIERIE - ATD",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-16",
+  "limite": "2027-01-18T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121827",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-17"
  },
  "26-120368": {
   "id": "26-120368",
