@@ -1,4 +1,212 @@
 {
+ "26-121711": {
+  "id": "26-121711",
+  "objet": "Prestations de mise en oeuvre, de déploiement et de résolution des incidents techniques survenant sur les matériels micro-informatiques",
+  "acheteur": "Centrale d'achat d'amiens metropole",
+  "departements": [
+   "80"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-19T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121711",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-122001": {
+  "id": "26-122001",
+  "objet": "Mise en oeuvre, exploitation, maintenance, hébergement et évolution de la solution OpenENT NG à destination des collèges publics de Charente",
+  "acheteur": "Conseil Départemental de la Charente",
+  "departements": [
+   "16"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-02-05T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122001",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-122165": {
+  "id": "26-122165",
+  "objet": "Acquisition d'une solution de visionneuse de documents pour tous les produits OKANTIS",
+  "acheteur": "GIP OKANTIS",
+  "departements": [
+   "87"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122165",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-122075": {
+  "id": "26-122075",
+  "objet": "Acquisition d'un système d'information archivistique (SIA)",
+  "acheteur": "REGION CENTRE VAL DE LOIRE",
+  "departements": [
+   "45"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-02-02T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122075",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-18"
+ },
+ "26-122029": {
+  "id": "26-122029",
+  "objet": "Réalisation de l’enquête 2027 sur la qualité des services voix/SMS et des services de données en zones d’habitation et sur les axes de transport en France hexagonale (y compris la Corse)",
+  "acheteur": "Arcep",
+  "departements": [
+   "75",
+   "13",
+   "33",
+   "59",
+   "69",
+   "91",
+   "92",
+   "93",
+   "94"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-02-01T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122029",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-18"
+ },
+ "26-121593": {
+  "id": "26-121593",
+  "objet": "MAINTENANCE ET DEVELOPPEMENT DE L'APPLICATION DE SUPERVISION RIVAGE",
+  "acheteur": "Communauté d'Agglomération de La Rochelle",
+  "departements": [
+   "17"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-27T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121593",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-122051": {
+  "id": "26-122051",
+  "objet": "Fourniture et livraison de denrées alimentaires et consommables pour le self de l'Ile de loisirs de Cergy-Pontoise avec assistance technique et logiciel",
+  "acheteur": "SMEAG de la BPAI de Cergy-Pontoise",
+  "departements": [
+   "95"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-02-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122051",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-121831": {
+  "id": "26-121831",
+  "objet": "MISSION DE SUPPORT A UN SERVICE ADMINISTRATIF ET FINANCIER POUR LA MAITRISE DU PROGICIEL PEP",
+  "acheteur": "ETBT du Château de Versailles",
+  "departements": [
+   "78",
+   "75"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2026-12-30T09:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121831",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-121847": {
+  "id": "26-121847",
+  "objet": "Fourniture, déploiement et maintenance d'un logiciel de supervision des infrastructures de recharge pour véhicules électriques",
+  "acheteur": "Syndicat Intercommunal d'Énergies de Maine-et-Loire (Siéml)",
+  "departements": [
+   "49",
+   "29",
+   "44"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-08T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121847",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-122182": {
+  "id": "26-122182",
+  "objet": "Fourniture, installation, paramétrage, mise en service, formation, maintenance et support d’un logiciel dédié à l’identité vigilance dans le cadre des activités de PMA",
+  "acheteur": "CHU AMIENS PICARDIE",
+  "departements": [
+   "80"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2026-12-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122182",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-122116": {
+  "id": "26-122116",
+  "objet": "ACCORD-CADRE RELATIF AU CONTRAT MULTISERVICES CMS-7",
+  "acheteur": "EPMQB",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2026-12-17T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122116",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-121865": {
+  "id": "26-121865",
+  "objet": "TMA DIALOG",
+  "acheteur": "CNRS Délégation Occitanie Ouest",
+  "departements": [
+   "31",
+   "92"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-02-01T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121865",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-122699": {
+  "id": "26-122699",
+  "objet": "AMO pour la mise en oeuvre d'un portail citoyen et la refonte des sites internet",
+  "acheteur": "Communauté de Communes du Briançonnais",
+  "departements": [
+   "5",
+   "75"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-20T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122699",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
  "26-121273": {
   "id": "26-121273",
   "objet": "Mise à disposition d’un Environnement Collaboratif Sécurisé (ECS) en mode SaaS pour le Groupe Caisse des Dépôts",
@@ -282,6 +490,69 @@
   "procedure": "Procédure Négociée",
   "categorie": "logiciel",
   "vu_le": "2026-12-17"
+ },
+ "26-122311": {
+  "id": "26-122311",
+  "objet": "ACQUISITION ET MAINTENANCE D'UNE SOLUTION DE GESTION INFORMATISÉE (BILLETTERIE) POUR LE CENTRE AQUATIQUE COUVERT ET LE STADE D'EAUX VIVES",
+  "acheteur": "Ville de Cesson-Sévigné",
+  "departements": [
+   "35",
+   "56",
+   "53",
+   "22"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122311",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-18"
+ },
+ "26-122439": {
+  "id": "26-122439",
+  "objet": "Etude de diagnostic et de faisabilité technique pour l'interopérabilité transfrontalière de l'outil Inforoute 04",
+  "acheteur": "Département des Alpes de Haute Provence",
+  "departements": [
+   "4"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-02-02T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122439",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
+ },
+ "26-122281": {
+  "id": "26-122281",
+  "objet": "Acquisition d'une solution de gestion et de matériels pour les sites touristiques et évènementiels",
+  "acheteur": "Ville de Talmont - Saint Hilaire (85)",
+  "departements": [
+   "85"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-18T09:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122281",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-18"
+ },
+ "26-122418": {
+  "id": "26-122418",
+  "objet": "Prestation de service de reprise et de développement d'une application Web de gestion des membres et des activités, spécifique au Gip Cannes Seniors Le Club",
+  "acheteur": "Cannes Seniors Le Club",
+  "departements": [
+   "6"
+  ],
+  "parution": "2026-12-17",
+  "limite": "2027-01-21T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122418",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-18"
  },
  "26-121468": {
   "id": "26-121468",
