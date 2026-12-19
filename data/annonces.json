@@ -207,6 +207,66 @@
   "categorie": "web",
   "vu_le": "2026-12-18"
  },
+ "26-122957": {
+  "id": "26-122957",
+  "objet": "Plateforme Web De Concertation Avec Les Habitants - Parametrage, Installation, Hebergement Et Maintenance",
+  "acheteur": "Ville de Rennes",
+  "departements": [
+   "35"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122957",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-19"
+ },
+ "26-122861": {
+  "id": "26-122861",
+  "objet": "Acquisition d'un logiciel métier pour la gestion des actes administratifs",
+  "acheteur": "Communauté d'Agglomération Riom Limagne et Volcans",
+  "departements": [
+   "63"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122861",
+  "type": "Fournitures",
+  "procedure": "Procédure Adaptée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-19"
+ },
+ "26-123071": {
+  "id": "26-123071",
+  "objet": "Conception, réalisation, mise en ligne et maintenance du site internet du Hall 9, lieu imaginé par Decoset sur l'île du Ramier, à Toulouse, avec un écopoint et un espace de sensibi",
+  "acheteur": "Syndicat Mixte Decoset",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-18T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123071",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-19"
+ },
+ "26-122785": {
+  "id": "26-122785",
+  "objet": "Fourniture, déploiement et mise en oeuvre d'une solution CRM Marketing B2C",
+  "acheteur": "Brest en vue GIE",
+  "departements": [
+   "29"
+  ],
+  "parution": "2026-12-18",
+  "limite": "2027-01-22T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122785",
+  "type": "Services",
+  "procedure": "Procédure Restreinte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-19"
+ },
  "26-121273": {
   "id": "26-121273",
   "objet": "Mise à disposition d’un Environnement Collaboratif Sécurisé (ECS) en mode SaaS pour le Groupe Caisse des Dépôts",
