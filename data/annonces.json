@@ -1,4 +1,127 @@
 {
+ "26-122651": {
+  "id": "26-122651",
+  "objet": "Conception d'une application mobile pour découvrir les métiers de l'événementiel",
+  "acheteur": "OPCO ATLAS",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-29T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122651",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-20"
+ },
+ "26-122543": {
+  "id": "26-122543",
+  "objet": "Fourniture d'abonnements Microsoft 365 et accompagnement à la mise en service de l'environnement",
+  "acheteur": "SPL O.P.E. Oser pour l'éducation",
+  "departements": [
+   "974"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-15T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122543",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-20"
+ },
+ "26-122646": {
+  "id": "26-122646",
+  "objet": "Réseaux campus, datacenter et WIFI du GHT Union Hospitalière de Cornouaille : prestations et maintenance",
+  "acheteur": "Centre Hospitalier de Cornouaille Quimper",
+  "departements": [
+   "29"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-27T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122646",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-20"
+ },
+ "26-122273": {
+  "id": "26-122273",
+  "objet": "Infogérance des serveurs du Centre hospitalier spécialisé de Saint Cyr au Mont d'Or",
+  "acheteur": "Centre hospitalier de Villefranche sur Saône",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-12-19",
+  "limite": "2027-01-18T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122273",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-20"
+ },
+ "26-122327": {
+  "id": "26-122327",
+  "objet": "Acquisition, installation, mise en service et garantie sur site d'écrans numériques interactifs, matériels et prestations associés pour la Ville de Lille et ses communes associées Lomme et Hellemme...",
+  "acheteur": "Ville de Lille",
+  "departements": [
+   "59",
+   "2",
+   "62",
+   "60"
+  ],
+  "parution": "2026-12-19",
+  "limite": "2027-02-16T13:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122327",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-20"
+ },
+ "26-122415": {
+  "id": "26-122415",
+  "objet": "L'acquisition, mise en œuvre (intégration, paramétrage, reprise des données, déploiement), formation, conduite du changement ainsi que la maintenance (corrective, évolutive et réglementaire)",
+  "acheteur": "CHD VENDEE",
+  "departements": [
+   "85"
+  ],
+  "parution": "2026-12-19",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122415",
+  "type": "Fournitures",
+  "procedure": "Procédure NC",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-20"
+ },
+ "26-122481": {
+  "id": "26-122481",
+  "objet": "Marché de réalisation, d'exploitation et de maintenance de l'application CYRUS (évolution de l'outil de retour d'expérience des événements de sécurité ferroviaire)",
+  "acheteur": "Ets Public Securité ferroviaire",
+  "departements": [
+   "80"
+  ],
+  "parution": "2026-12-19",
+  "limite": "2027-03-01T07:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122481",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-20"
+ },
+ "26-122503": {
+  "id": "26-122503",
+  "objet": "TELEASSISTANCE - Location de transmetteurs à domicile, maintenance du parc de transmetteurs et autres équipements",
+  "acheteur": "CCAS d'ORLEANS",
+  "departements": [
+   "45"
+  ],
+  "parution": "2026-12-19",
+  "limite": "2027-01-28T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122503",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-20"
+ },
  "26-121711": {
   "id": "26-121711",
   "objet": "Prestations de mise en oeuvre, de déploiement et de résolution des incidents techniques survenant sur les matériels micro-informatiques",
