@@ -1,4 +1,36 @@
 {
+ "26-123229": {
+  "id": "26-123229",
+  "objet": "Fourniture API Google Platform (Maps, Places, Routes) et services associés",
+  "acheteur": "ACTION LOGEMENT SERVICES",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-21",
+  "limite": "2027-01-18T14:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123229",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-123480": {
+  "id": "26-123480",
+  "objet": "Accord-Cadre De Services à Bons De Commande : Réalisation de divers services d'impression, de Publication Assistée par Ordinateur (Pao), de mise en page de fichiers à finalité d'im",
+  "acheteur": "Commune du Grau du Roi",
+  "departements": [
+   "30",
+   "34",
+   "13"
+  ],
+  "parution": "2026-12-21",
+  "limite": "2027-02-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123480",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-21"
+ },
  "26-122651": {
   "id": "26-122651",
   "objet": "Conception d'une application mobile pour découvrir les métiers de l'événementiel",
@@ -43,6 +75,206 @@
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
   "vu_le": "2026-12-20"
+ },
+ "26-123125": {
+  "id": "26-123125",
+  "objet": "Fourniture et pose de vidéoprotection, et prestations associées",
+  "acheteur": "Agglomération Région Compiègne",
+  "departements": [
+   "2",
+   "60",
+   "75",
+   "80"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123125",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-122872": {
+  "id": "26-122872",
+  "objet": "Tierce Maintenance Applicative de la solution Offre de Formation en ligne (OFeli) et développements.",
+  "acheteur": "Gip Carif-Oref Des Pays de la Loire",
+  "departements": [
+   "44",
+   "35",
+   "14"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-02-09T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122872",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-21"
+ },
+ "26-123146": {
+  "id": "26-123146",
+  "objet": "FOURNITURE, MISE EN OEUVRE ET MAINTENANCE D'UNE SOLUTION DE GESTION ELECTRONIQUE DES DOCUMENTS (GED) TRANSVERSE POUR LE CNFPT",
+  "acheteur": "CNFPT - Direction de l'achat public",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-26T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123146",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-123187": {
+  "id": "26-123187",
+  "objet": "Fourniture de petits matériels, de consommables informatiques et de reprographie, et d'accessoires audiovisuels et de téléphonie (3 lots)",
+  "acheteur": "Groupement Versailles",
+  "departements": [
+   "78"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-22T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123187",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-21"
+ },
+ "26-122838": {
+  "id": "26-122838",
+  "objet": "Mise à disposition d’un Environnement Collaboratif Sécurisé (ECS) en mode SaaS pour le Groupe Caisse des Dépôts",
+  "acheteur": "Caisse des dépôts",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-21T11:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122838",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-123041": {
+  "id": "26-123041",
+  "objet": "Hébergement et maintien en conditions opérationnelles de la Base de données anonymes et de la Base de données de suivi et prestations associées",
+  "acheteur": "Conseil National Ordre Des Pharmaciens",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123041",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-21"
+ },
+ "26-122757": {
+  "id": "26-122757",
+  "objet": "Marché d'équipements informatiques - Accord-cadre - Fourniture d'équipements informatiques et logiciels",
+  "acheteur": "Sénat",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-02-02T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122757",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-122816": {
+  "id": "26-122816",
+  "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE POUR LES TRAVAUX DE GENIE CIVIL TELECOM ET LA FIBRE OPTIQUE",
+  "acheteur": "Communauté d'Agglomération Hénin Carvin",
+  "departements": [
+   "62"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-14T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122816",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-21"
+ },
+ "26-122869": {
+  "id": "26-122869",
+  "objet": "Fourniture d'une solution de paie, d'une solution de gestion des temps et activités (GTA) et prestations associées",
+  "acheteur": "Théâtre National de l'Odéon",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122869",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
+ },
+ "26-123198": {
+  "id": "26-123198",
+  "objet": "Hébergement en Cloud Privé dédié Proxmox VE, MCO, infogérance système IT",
+  "acheteur": "Association ASF Vacances",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-01-28T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123198",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-21"
+ },
+ "26-123117": {
+  "id": "26-123117",
+  "objet": "Tierce Maintenance Applicative (TMA)",
+  "acheteur": "OFFICE FRANCAIS DE LA BIODIVERSITE",
+  "departements": [
+   "94"
+  ],
+  "parution": "2026-12-20",
+  "limite": "2027-02-15T12:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123117",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-21"
+ },
+ "26-123060": {
+  "id": "26-123060",
+  "objet": "Marché global de performance relatif à la réhabilitation, l'exploitation et la maintenance du Datacenter du GIP Gigalis situé aux Sables d'Olonne - PHASE CANDIDATURE",
+  "acheteur": "Groupement d'intérêt public - GIP Gigalis",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-20",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123060",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "infra",
+  "vu_le": "2026-12-21"
+ },
+ "26-123218": {
+  "id": "26-123218",
+  "objet": "Fourniture d’un système de gestion de bibliothèque en mode service (SaaS)",
+  "acheteur": "Comue de Toulouse",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-20",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123218",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-21"
  },
  "26-122273": {
   "id": "26-122273",
