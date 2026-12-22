@@ -1,4 +1,177 @@
 {
+ "26-123392": {
+  "id": "26-123392",
+  "objet": "Fourniture de solutions anti-malware, anti-spam et prestations associées",
+  "acheteur": "Ministère de l'éducation nationale",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-02-03T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123392",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-22"
+ },
+ "26-123305": {
+  "id": "26-123305",
+  "objet": "Fourniture d'équipements pour l'aménagement des postes de travail",
+  "acheteur": "Communauté d'agglomération du Cotentin",
+  "departements": [
+   "50"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-21T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123305",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-22"
+ },
+ "26-123437": {
+  "id": "26-123437",
+  "objet": "ENTRETIEN, MAINTENANCE PREVENTIVE ET CURATIVE, RENOUVELLEMENT DU MATERIEL ET EXTENSION DU DISPOSITIF DE VIDEOPROTECTION SUR LE TERRITOIRE DE LA VILLE DE CHAMBERY",
+  "acheteur": "Ville de Chambéry",
+  "departements": [
+   "73"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123437",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-22"
+ },
+ "26-123926": {
+  "id": "26-123926",
+  "objet": "Actualisation Des Bâtiments De L'Agglo3d, Du Modèle Numérique De Terrain Et Prestations Associées",
+  "acheteur": "Bordeaux Métropole",
+  "departements": [
+   "33"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-20T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123926",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
+ },
+ "26-123351": {
+  "id": "26-123351",
+  "objet": "Accord-cadre à bons de commande pour la fourniture de matériels informatiques et services de maintenance, ainsi que fourniture de logiciels, licences, abonnements et services informatiques associés.",
+  "acheteur": "Haras National du Pin",
+  "departements": [
+   "61"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-02-08T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123351",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-22"
+ },
+ "26-123410": {
+  "id": "26-123410",
+  "objet": "Marché de réalisation, d'exploitation et de maintenance de l'application CYRUS (évolution de l'outil de retour d'expérience des événements de sécurité ferroviaire)",
+  "acheteur": "Ets Public Securité ferroviaire",
+  "departements": [
+   "80"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-03-01T07:30",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123410",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
+ },
+ "26-123421": {
+  "id": "26-123421",
+  "objet": "Modernisation des principaux outils de communication numérique de la Ville de Blois et d’Agglopolys – Relance lot 2",
+  "acheteur": "Ville de Blois (41)",
+  "departements": [
+   "41"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123421",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
+ },
+ "26-123983": {
+  "id": "26-123983",
+  "objet": "Travaux de mise en place d'équipements d'autosurveillance sur des déversoirs d'orage du secteur nord (Sartrouville, Maisons-Laffitte, Montesson)",
+  "acheteur": "Ca Saint Germain Boucles De Seine",
+  "departements": [
+   "78"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-02-08T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123983",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-22"
+ },
+ "26-124012": {
+  "id": "26-124012",
+  "objet": "Maîtrise d’œuvre pour la rénovation des installations de climatisation des salles serveurs et réseaux de la CPAM du Gard",
+  "acheteur": "CPAM du GARD",
+  "departements": [
+   "30",
+   "13",
+   "34",
+   "84",
+   "26",
+   "31",
+   "69",
+   "75",
+   "38"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124012",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "infra",
+  "vu_le": "2026-12-22"
+ },
+ "26-124019": {
+  "id": "26-124019",
+  "objet": "Maintenance, hébergement et modernisation ciblée du site internet de Var Habitat",
+  "acheteur": "OPH Var Habitat",
+  "departements": [
+   "83"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124019",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
+ },
+ "26-123293": {
+  "id": "26-123293",
+  "objet": "Fourniture de prestations d'assistance à la refonte et à la modernisation des applications de gestion du plan cadastral de la DGFIP",
+  "acheteur": "Direction Générale des Finances Publiques - DRS",
+  "departements": [
+   "93"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-02-12T18:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123293",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
+ },
  "26-123229": {
   "id": "26-123229",
   "objet": "Fourniture API Google Platform (Maps, Places, Routes) et services associés",
@@ -30,6 +203,21 @@
   "procedure": "Procédure Ouverte",
   "categorie": "materiel",
   "vu_le": "2026-12-21"
+ },
+ "26-123637": {
+  "id": "26-123637",
+  "objet": "Prestations De Formation Bureautique Et Informatique",
+  "acheteur": "Region Centre Val De Loire",
+  "departements": [
+   "45"
+  ],
+  "parution": "2026-12-21",
+  "limite": "2027-01-21T09:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123637",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-22"
  },
  "26-122651": {
   "id": "26-122651",
