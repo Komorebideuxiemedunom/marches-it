@@ -1,4 +1,125 @@
 {
+ "26-123732": {
+  "id": "26-123732",
+  "objet": "Hébergement externalisé",
+  "acheteur": "CNAVPL",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123732",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
+ },
+ "26-123885": {
+  "id": "26-123885",
+  "objet": "Prestations de gestion technique et logistique du parc d’iPad et de leurs accessoires",
+  "acheteur": "ECOLE NATIONALE DE L’AVIATION CIVILE",
+  "departements": [
+   "31"
+  ],
+  "parution": "2026-12-23",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123885",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
+ },
+ "26-123890": {
+  "id": "26-123890",
+  "objet": "Fourniture et pose d'équipements et maintenance du système de vidéoprotection et de télécommunication de la Commune de Beaucaire",
+  "acheteur": "Ville de Beaucaire (30)",
+  "departements": [
+   "30"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123890",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-23"
+ },
+ "26-124068": {
+  "id": "26-124068",
+  "objet": "Déploiement et maintenance d'un système d'aide à la gestion du trafic (SAGT)",
+  "acheteur": "Collectivité européenne d Alsace",
+  "departements": [
+   "67",
+   "68"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-25T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124068",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
+ },
+ "26-123850": {
+  "id": "26-123850",
+  "objet": "Accord-cadre relatif à la modernisation du système central vidéo du réseau TCL de surface",
+  "acheteur": "SYTRAL Mobilités - TRANSPORT",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-12-23",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123850",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "materiel",
+  "vu_le": "2026-12-23"
+ },
+ "26-123988": {
+  "id": "26-123988",
+  "objet": "Acquisition et maintenance de photocopieurs multifonctions avec services associés",
+  "acheteur": "Conseil départemental du Gard",
+  "departements": [
+   "30"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-02-05T15:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123988",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-23"
+ },
+ "26-124035": {
+  "id": "26-124035",
+  "objet": "Maintenance du parc de dosimètres, bornes de lecture et licences informatiques APVL",
+  "acheteur": "CHU de Lille - ES du GHT HPGL",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124035",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-23"
+ },
+ "26-124409": {
+  "id": "26-124409",
+  "objet": "2027_fb_001 Infogerance Si",
+  "acheteur": "Epf Auvergne",
+  "departements": [
+   "63"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-19T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124409",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-23"
+ },
  "26-123392": {
   "id": "26-123392",
   "objet": "Fourniture de solutions anti-malware, anti-spam et prestations associées",
@@ -171,6 +292,96 @@
   "procedure": "Procédure Ouverte",
   "categorie": "web",
   "vu_le": "2026-12-22"
+ },
+ "26-124169": {
+  "id": "26-124169",
+  "objet": "Infogérance et assistance informatique pour le système d'information de la commune de Haute-Goulaine",
+  "acheteur": "Commune de Haute-Goulaine",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-02-08T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124169",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-23"
+ },
+ "26-124229": {
+  "id": "26-124229",
+  "objet": "Fourniture, déploiement et maintenance d'un logiciel de paie",
+  "acheteur": "CERIB",
+  "departements": [
+   "28"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124229",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-23"
+ },
+ "26-124129": {
+  "id": "26-124129",
+  "objet": "FOURNITURE, INSTALLATION ET MAINTENANCE D'UN DISPOSITIF DE VIDEOPROTECTION",
+  "acheteur": "COMMUNE DE LOCMIQUELIC",
+  "departements": [
+   "56"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124129",
+  "type": "Fournitures",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
+ },
+ "26-124032": {
+  "id": "26-124032",
+  "objet": "Création, déploiement, hébergement, exploitation et maintenance d'une solution de gestion dématérialisée du dispositif « Ambassadeur Touristique de l'Indre »",
+  "acheteur": "Département de L'Indre",
+  "departements": [
+   "36"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-18T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124032",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-23"
+ },
+ "26-124313": {
+  "id": "26-124313",
+  "objet": "Refonte Et Exploitation De La Plateforme Emploi Et Attractivité",
+  "acheteur": "Roannais Agglomeration",
+  "departements": [
+   "42"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-26T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124313",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
+ },
+ "26-124224": {
+  "id": "26-124224",
+  "objet": "TIERCE MAINTENANCE APPLICATIVE DU CRM SALESFORCE DE LA CCI HAUTS-DE-FRANCE",
+  "acheteur": "CCI de région Hauts-de-France",
+  "departements": [
+   "59"
+  ],
+  "parution": "2026-12-22",
+  "limite": "2027-01-22T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124224",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-23"
  },
  "26-123229": {
   "id": "26-123229",
@@ -12815,96 +13026,6 @@
   "parution": "2026-09-24",
   "limite": "2026-10-27T11:00",
   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91755",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-91393": {
-  "id": "26-91393",
-  "objet": "Renouvellement et support des licences 3DEXPERIENCE et CATIA V5",
-  "acheteur": "IFPEN",
-  "departements": [
-   "92"
-  ],
-  "parution": "2026-09-23",
-  "limite": "2026-10-23T17:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91393",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-91300": {
-  "id": "26-91300",
-  "objet": "Marché de fourniture, de mise en oeuvre et de maintenance d'un système d'information des Ressources Humaines (SIRH) pour Espacil Habitat et Espacil Accession",
-  "acheteur": "service info",
-  "departements": [
-   "35"
-  ],
-  "parution": "2026-09-23",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91300",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92116": {
-  "id": "26-92116",
-  "objet": "Prestation pour un abonnement sur une plateforme ayant pour objectif l'hébergement de vidéos à mettre en ligne sur le site manche.fr ou pour du stockage",
-  "acheteur": "Département de la Manche",
-  "departements": [
-   "50"
-  ],
-  "parution": "2026-09-23",
-  "limite": "2026-10-19T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92116",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-91509": {
-  "id": "26-91509",
-  "objet": "Réfection des systèmes audiovisuels des amphithéâtres parisiens de l'Ecole Nationale de la Magistrature",
-  "acheteur": "ECOLE NATIONALE DE LA MAGISTRATURE",
-  "departements": [
-   "33"
-  ],
-  "parution": "2026-09-23",
-  "limite": "2026-11-02T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91509",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-91490": {
-  "id": "26-91490",
-  "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE -SERVICES DE TÉLÉCOMMUNICATIONS VOIX ET DONNÉES - 4 LOTS",
-  "acheteur": "Région Réunion",
-  "departements": [
-   "974"
-  ],
-  "parution": "2026-09-23",
-  "limite": "2026-10-26T08:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91490",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-91870": {
-  "id": "26-91870",
-  "objet": "Infogérance des systèmes d'information de la COPAMO - 2027 - 2030",
-  "acheteur": "COPAMO Communauté de Communes du Pays Mornantais",
-  "departements": [
-   "69"
-  ],
-  "parution": "2026-09-23",
-  "limite": "2026-10-15T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91870",
   "type": "Services",
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
