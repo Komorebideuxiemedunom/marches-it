@@ -1,4 +1,125 @@
 {
+ "26-124212": {
+  "id": "26-124212",
+  "objet": "Fourniture en mode SAAS, mise en oeuvre et maintien en condition opérationnelle d'une ou plusieurs solutions de paie, de gestion des temps et des activités et de gestion des talents",
+  "acheteur": "ANGDM",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-25T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124212",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124337": {
+  "id": "26-124337",
+  "objet": "Prestations d'expertise et formation sur le logiciel QLIKSENSE pour le groupement de commandes Nantes Métropole, ville de Nantes et son CCAS",
+  "acheteur": "Nantes Métropole",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-29T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124337",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124100": {
+  "id": "26-124100",
+  "objet": "2026-104 - Acquisition, hébergement, infogérance et maintenance du Système d'Archivage Électronique (SAE) pour les Hôpitaux publics de l'Artois",
+  "acheteur": "Centre Hospitalier de Lens",
+  "departements": [
+   "62"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-11T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124100",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-24"
+ },
+ "26-124522": {
+  "id": "26-124522",
+  "objet": "Accord-cadre composite mono-attributaire portant sur la fourniture, la mise en oeuvre et la tierce maintenance applicative d'une solution de marketing multicanal",
+  "acheteur": "AUDENCIA EESC",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-24",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124522",
+  "type": "Services",
+  "procedure": "Procédure Négociée",
+  "categorie": "web",
+  "vu_le": "2026-12-24"
+ },
+ "26-124547": {
+  "id": "26-124547",
+  "objet": "Fourniture de licences et expertise pour la mise en œuvre de la plateforme de données de l'Agglomération",
+  "acheteur": "COMMUNAUTE D'AGGLOMERATION PARIS-SACLAY",
+  "departements": [
+   "91"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-20T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124547",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124336": {
+  "id": "26-124336",
+  "objet": "Evolutions applicatives et maintien en conditions opérationnelles du logiciel libre « Bien VU » pour la gestion des signalements avec son framework Lutèce",
+  "acheteur": "Etablissement Public Territorial Plaine Commune",
+  "departements": [
+   "93"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-28T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124336",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124088": {
+  "id": "26-124088",
+  "objet": "Accord-cadre portant sur la fourniture et l'intégration de matériels, de logiciels informatiques et de services d'infogérance",
+  "acheteur": "COMMUNE DE PREVESSIN-MOENS",
+  "departements": [
+   "1"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-02-01T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124088",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124136": {
+  "id": "26-124136",
+  "objet": "PRESTATIONS D'EXPERTISE DATA",
+  "acheteur": "Association pour la gestion du régime de Garantie des créances des Salariés (AGS)",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-21T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124136",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-24"
+ },
  "26-123732": {
   "id": "26-123732",
   "objet": "Hébergement externalisé",
@@ -119,6 +240,85 @@
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
   "vu_le": "2026-12-23"
+ },
+ "26-124700": {
+  "id": "26-124700",
+  "objet": "Accord-cadre à bons de commande relatif à l'acquisition et la mise en service d'écrans numériques interactifs pour les écoles de la Ville de Perpignan",
+  "acheteur": "Mairie de Perpignan",
+  "departements": [
+   "66"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-29T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124700",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-24"
+ },
+ "26-124779": {
+  "id": "26-124779",
+  "objet": "Fournitures d'Accès Internet, Intranet Chambre de Métiers et de l'Artisanat de Guadeloupe 2027",
+  "acheteur": "CMA Guadeloupe",
+  "departements": [
+   "971"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-22T19:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124779",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "web",
+  "vu_le": "2026-12-24"
+ },
+ "26-124744": {
+  "id": "26-124744",
+  "objet": "Refonte du site internet aveyron.fr et création du site internet actualites.aveyron.fr",
+  "acheteur": "Département de l'Aveyron",
+  "departements": [
+   "12"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-18T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124744",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-24"
+ },
+ "26-124621": {
+  "id": "26-124621",
+  "objet": "Accord-cadre FTTH 2027 - Raccordement, maintenance et travaux exceptionnels sur les réseaux existants",
+  "acheteur": "FIBRESO",
+  "departements": [
+   "57",
+   "54",
+   "88",
+   "55",
+   "67"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-02-02T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124621",
+  "type": "Travaux",
+  "procedure": "Procédure Ouverte",
+  "categorie": "telecom",
+  "vu_le": "2026-12-24"
+ },
+ "26-124579": {
+  "id": "26-124579",
+  "objet": "Tierce maintenance applicative des bases de données du Syctom, notamment Oracle 11G, Oracle 19C et Microsoft SQL Server 2017 et 2022.",
+  "acheteur": "Syctom : Agence métropolitaine des déchets",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-23",
+  "limite": "2027-01-22T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124579",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-24"
  },
  "26-123392": {
   "id": "26-123392",
@@ -12905,130 +13105,6 @@
   "type": "Services",
   "procedure": "Procédure NC",
   "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-91978": {
-  "id": "26-91978",
-  "objet": "Fourniture de matériels d’impression connectés",
-  "acheteur": "Communauté d’agglomération de GrandAngoulême",
-  "departements": [
-   "16"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-26T15:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91978",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-91790": {
-  "id": "26-91790",
-  "objet": "Hébergement et TMA du site internet du Cnap",
-  "acheteur": "CENTRE NATIONAL DES ARTS PLASTIQUES",
-  "departements": [
-   "75",
-   "93"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-11-04T12:30",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91790",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-91588": {
-  "id": "26-91588",
-  "objet": "Marché de type accord cadre à bon de commande avec un maximum en valeur pour la fourniture , d' installation et maintenance associée de matériels informatiques pour la Médiathèque de Soula",
-  "acheteur": "SEMSAMAR (973)",
-  "departements": [
-   "973"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-09-28T15:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91588",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-91925": {
-  "id": "26-91925",
-  "objet": "Accords-cadres de prestations pour la Direction des Systèmes d'Information - 13 lots",
-  "acheteur": "SEMITAN",
-  "departements": [
-   "44"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-14T10:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91925",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92369": {
-  "id": "26-92369",
-  "objet": "Assistance,maintenance informatique et achat,livraison,installation de matériel et fournitures informatiques",
-  "acheteur": "Mairie de la Bouilladisse",
-  "departements": [
-   "13"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-30T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92369",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-91555": {
-  "id": "26-91555",
-  "objet": "Accord-cadre ayant pour objet des prestations de services de télécommunication pour le compte de France terre d'asile",
-  "acheteur": "France terre d'asile - siège social",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-27T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91555",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-92390": {
-  "id": "26-92390",
-  "objet": "Prestations de conseils, stratégie et relations avec la presse",
-  "acheteur": "INSEAMM",
-  "departements": [
-   "4",
-   "6",
-   "13",
-   "84"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-22T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92390",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-91755": {
-  "id": "26-91755",
-  "objet": "FOURNITURE, INSTALLATION ET MAINTENANCE D'UNE SOLUTION D'INTERCONNEXION DES SITES DU SMGEAG",
-  "acheteur": "Syndicat Mixte de Gestion de l'Eau et de l'Assainissement de Guadeloupe",
-  "departements": [
-   "971"
-  ],
-  "parution": "2026-09-24",
-  "limite": "2026-10-27T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-91755",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
   "vu_le": "2026-10-23"
  }
 }
