@@ -120,6 +120,21 @@
   "categorie": "web",
   "vu_le": "2026-12-24"
  },
+ "26-125011": {
+  "id": "26-125011",
+  "objet": "Fourniture, mise en oeuvre, hébergement, maintenance et exploitation d'une plateforme de réservation en ligne d'hébergements et de séjours packagés",
+  "acheteur": "OFFICE INTERCOMMUNAL DE TOURISME DE LA CAPA (OIT CAPA)",
+  "departements": [
+   "20A"
+  ],
+  "parution": "2026-12-24",
+  "limite": "2027-01-04T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125011",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-25"
+ },
  "26-123732": {
   "id": "26-123732",
   "objet": "Hébergement externalisé",
@@ -12895,215 +12910,6 @@
   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92507",
   "type": "Services",
   "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92613": {
-  "id": "26-92613",
-  "objet": "fourniture de matériels informatiques et de licences de logiciels de systèmes d'exploitation pour le compte du Domaine national de Chambord.",
-  "acheteur": "Domaine national de Chambord",
-  "departements": [
-   "41"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-22T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92613",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92958": {
-  "id": "26-92958",
-  "objet": "Le présent marché a pour objet la fourniture, en mode SaaS, d’une solution de coffre-fort numérique RH destinée aux établissements publics adhérents d’e-Collectivités.",
-  "acheteur": "Syndicat Mixte e-Collectivités",
-  "departements": [
-   "85"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-14T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92958",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92150": {
-  "id": "26-92150",
-  "objet": "Gestion technique et opérationnelle liée au câble sous-marin \"Guadeloupe Numérique\"",
-  "acheteur": "Région Guadeloupe",
-  "departements": [
-   "971"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-09-30T16:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92150",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-92168": {
-  "id": "26-92168",
-  "objet": "Réseaux campus, datacenter et WIFI du GHT Union Hospitalière de Cornouaille : prestations et maintenance",
-  "acheteur": "Centre Hospitalier de Cornouaille Quimper",
-  "departements": [
-   "29"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-28T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92168",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92086": {
-  "id": "26-92086",
-  "objet": "Acquisition, déploiement et maintenance de dispositifs de vidéo-protection, du réseau de transmission et des applicatifs IP associés",
-  "acheteur": "Ville de Puteaux",
-  "departements": [
-   "92"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-28T13:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92086",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92103": {
-  "id": "26-92103",
-  "objet": "Accès à une plateforme d’apprentissage en ligne (e-learning) dédiée à la préparation et à l’entraînement aux certifications officielles de langues",
-  "acheteur": "ENSAM",
-  "departements": [
-   "75",
-   "33",
-   "51",
-   "57",
-   "59",
-   "49",
-   "53",
-   "13",
-   "73"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-28T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92103",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92158": {
-  "id": "26-92158",
-  "objet": "Conception, mise en oeuvre, hébergement, exploitation technique et maintenance du Système régional de distribution de la billettique Rémi",
-  "acheteur": "REGION CENTRE VAL DE LOIRE",
-  "departements": [
-   "45"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-11-02T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92158",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92852": {
-  "id": "26-92852",
-  "objet": "Sourcing - projet d'acquisition d'un logiciel de réalité virtuelle pour le SDIS de Saône-et-Loire",
-  "acheteur": "SDIS de Saône-et-Loire",
-  "departements": [
-   "71"
-  ],
-  "parution": "2026-09-25",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92852",
-  "type": "Fournitures",
-  "procedure": "Procédure Adaptée",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93014": {
-  "id": "26-93014",
-  "objet": "RENOUVELLEMENT DE LA GTB AINSI QUE DU LOGICIEL DE SUPERVISION DU PARC DES EXPOSITIONS D’ANGERS",
-  "acheteur": "ANGERS LOIRE TOURISME EXPO CONGRES",
-  "departements": [
-   "49"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-23T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93014",
-  "type": "Travaux",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92354": {
-  "id": "26-92354",
-  "objet": "INFOGÉRANCE DES INFRASTRUCTURES SERVEURS ET APPLICATIONS (ISA) DU CONSEIL DÉPARTEMENTAL DES BOUCHES-DU-RHÔNE",
-  "acheteur": "Conseil départemental des Bouches-du-Rhône",
-  "departements": [
-   "13"
-  ],
-  "parution": "2026-09-25",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92354",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92365": {
-  "id": "26-92365",
-  "objet": "2027 - AO infogérances",
-  "acheteur": "AUVERGNE RHONE ALPES TOURISME",
-  "departements": [
-   "69",
-   "63"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-29T10:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92365",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92856": {
-  "id": "26-92856",
-  "objet": "Réalisation, mise en service et garantie d'une application mobile touristique pour la vallée de l'Ubaye Serre Ponçon et d'un tableau de bord analytique connecté pour le pilotage du flux touristique.",
-  "acheteur": "Communauté de Communes de la Vallée de l'Ubaye Serre Ponçon (04)",
-  "departements": [
-   "4"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-26T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92856",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92387": {
-  "id": "26-92387",
-  "objet": "Marché de prestations de refonte architecturale, créative et technique, de maintenance et d'hébergement du site internet du Musée de l'Air et de l'Espace",
-  "acheteur": "Musée de l'Air et de l'Espace",
-  "departements": [
-   "93",
-   "92",
-   "91",
-   "75",
-   "78",
-   "95"
-  ],
-  "parution": "2026-09-25",
-  "limite": "2026-10-26T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92387",
-  "type": "Services",
-  "procedure": "Procédure NC",
   "categorie": "web",
   "vu_le": "2026-10-23"
  }
