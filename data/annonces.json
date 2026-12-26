@@ -1,4 +1,72 @@
 {
+ "26-124855": {
+  "id": "26-124855",
+  "objet": "Refonte du système d'information Routes et Rivière (SIR) de la Direction des Infrastructures de Mobilité : Gestion des données de la route, gestion des données de la rivière, saisie sur le terrain, pr",
+  "acheteur": "Conseil Départemental de la Mayenne",
+  "departements": [
+   "53"
+  ],
+  "parution": "2026-12-26",
+  "limite": "2027-01-26T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124855",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-26"
+ },
+ "26-124879": {
+  "id": "26-124879",
+  "objet": "FOURNITURE DE MATERIELS, EQUIPEMENTS ET COMPOSANTS DE RECHANGE RECONDITIONNÉS NECESSAIRES AU MAINTIEN EN CONDITION OPERATIONNELLE DU BACKBONE ET DES INFRASTRUCTURES RESEAU",
+  "acheteur": "RENATER",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "parution": "2026-12-26",
+  "limite": "2027-01-06T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124879",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-26"
+ },
+ "26-124686": {
+  "id": "26-124686",
+  "objet": "service réseau dans les territoires d’outre-mer français au profit du RIE",
+  "acheteur": "SPM-DSAF",
+  "departements": [
+   "75",
+   "972",
+   "971",
+   "973",
+   "974",
+   "977",
+   "978",
+   "976"
+  ],
+  "parution": "2026-12-25",
+  "limite": "2027-01-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124686",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-26"
+ },
+ "26-124704": {
+  "id": "26-124704",
+  "objet": "Fourniture de logiciels, d'éléments d'infrastructure et de prestations de support Oracle en complément du parc existant des bénéficiaires",
+  "acheteur": "Union des Groupements d'Achats Publics",
+  "departements": [
+   "77"
+  ],
+  "parution": "2026-12-25",
+  "limite": "2027-01-15T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124704",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-26"
+ },
  "26-124212": {
   "id": "26-124212",
   "objet": "Fourniture en mode SAAS, mise en oeuvre et maintien en condition opérationnelle d'une ou plusieurs solutions de paie, de gestion des temps et des activités et de gestion des talents",
@@ -12835,82 +12903,6 @@
   "type": "Services",
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92578": {
-  "id": "26-92578",
-  "objet": "ACQUISITION ET MAINTENANCE D'UNE INFRASTRUCTURE SIEM/SOC POUR LE COMPTE DE LA SOCIETE AEROPORTUAIRE GUADELOUPE POLE CARAÏBES",
-  "acheteur": "Société Aéroportuaire Guadeloupe Pôle Caraibes (SAGPC)",
-  "departements": [
-   "971"
-  ],
-  "parution": "2026-09-26",
-  "limite": "2026-10-14T16:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92578",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92463": {
-  "id": "26-92463",
-  "objet": "FOURNITURE DE MATERIEL INFORMATIQUE ET EQUIPEMENTS AUDIOVIDUELS - 2 LOTS",
-  "acheteur": "Mairie d'Agde",
-  "departements": [
-   "34"
-  ],
-  "parution": "2026-09-26",
-  "limite": "2026-10-26T10:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92463",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-92486": {
-  "id": "26-92486",
-  "objet": "prestations d’agrégateur d’agence de voyages, d’intégrateur type SBT/OBT et de carte logée, en lien avec l’outil de dématérialisation du process voyage",
-  "acheteur": "Amue.",
-  "departements": [
-   "75",
-   "34"
-  ],
-  "parution": "2026-09-26",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92486",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92548": {
-  "id": "26-92548",
-  "objet": "Prestations de services et maintenance de cuisines professionnelles des services du Premier ministre (site Ségur Fontenoy)",
-  "acheteur": "DSAF - SPM",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-09-26",
-  "limite": "2026-10-27T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92548",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92507": {
-  "id": "26-92507",
-  "objet": "Conception et adaptation graphiques des outils de communication",
-  "acheteur": "Communauté Urbaine de Dunkerque",
-  "departements": [
-   "59"
-  ],
-  "parution": "2026-09-26",
-  "limite": "2026-10-26T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92507",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
   "vu_le": "2026-10-23"
  }
 }
