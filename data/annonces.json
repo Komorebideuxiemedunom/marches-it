@@ -30,6 +30,21 @@
   "categorie": "materiel",
   "vu_le": "2026-12-26"
  },
+ "26-125041": {
+  "id": "26-125041",
+  "objet": "OUTIL DE GESTION RELATION CLIENT DE LA DSR (CRM)",
+  "acheteur": "SAILMI",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-26",
+  "limite": "2027-02-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125041",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-27"
+ },
  "26-124686": {
   "id": "26-124686",
   "objet": "service réseau dans les territoires d’outre-mer français au profit du RIE",
@@ -12715,194 +12730,6 @@
   "type": "Fournitures",
   "procedure": "Procédure Adaptée",
   "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92827": {
-  "id": "26-92827",
-  "objet": "Conception, mise en oeuvre et déploiement de la nouvelle identité graphique et du site internet du Domaine d'O",
-  "acheteur": "Cité Euro Théâtre AA Domaine d'O Montp",
-  "departements": [
-   "34"
-  ],
-  "parution": "2026-09-27",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92827",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92948": {
-  "id": "26-92948",
-  "objet": "Prestation d’infogérance d'un centre d'appels et d'assistance téléphonique aux utilisateurs et du support informatique de proximité pour le groupe CCIR Paris Ile-de-France",
-  "acheteur": "GIE GROUPE CCIR PARIS ILE DE FRANCE",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-28T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92948",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92792": {
-  "id": "26-92792",
-  "objet": "Maintenance et Support du Logiciel SAGE 1000 FRP en mode SaaS",
-  "acheteur": "OPCO MOBILITES",
-  "departements": [
-   "92"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-11-04T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92792",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92864": {
-  "id": "26-92864",
-  "objet": "Mise en oeuvre, maintenance et prestations associées d'une solution DRIMBOX au profit du GHT Alliance de Gironde L'accord-cadre composite se décompose comme suit : - Pour partie à un m",
-  "acheteur": "CHU BORDEAUX",
-  "departements": [
-   "33"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-30T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92864",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-92726": {
-  "id": "26-92726",
-  "objet": "Refonte du socle technique de l'application Salsa (système d'alerte sanitaire de l'Anses) - et maintenance applicative (Composants actuels : Alfresco community, Angular JS, Jquery, Bootstrap, Fr",
-  "acheteur": "ANSES",
-  "departements": [
-   "94"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-26T16:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92726",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-93116": {
-  "id": "26-93116",
-  "objet": "Services d'infrastructure informatique et de télécommunications pour la Communauté d'agglomération Lisieux Normandie",
-  "acheteur": "Communauté d'Agglomération Lisieux Normandie",
-  "departements": [
-   "14"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-22T14:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93116",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-93060": {
-  "id": "26-93060",
-  "objet": "Maintenance, rénovation et extension du système de vidéoprotection urbain",
-  "acheteur": "Mairie de Saint Julien de Concelles",
-  "departements": [
-   "44",
-   "49",
-   "56",
-   "75",
-   "85"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-11-03T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93060",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-92618": {
-  "id": "26-92618",
-  "objet": "TMA DMF",
-  "acheteur": "CNRS Délégation Occitanie Ouest",
-  "departements": [
-   "31",
-   "92"
-  ],
-  "parution": "2026-09-27",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92618",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-93115": {
-  "id": "26-93115",
-  "objet": "Prestations de mise à disposition de personnel intérimaire pour le compte du Centre Départemental Enfance Familles (CDEF)",
-  "acheteur": "Conseil départemental Loire Atlantique",
-  "departements": [
-   "44"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-26T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93115",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92769": {
-  "id": "26-92769",
-  "objet": "Prestations autour des applicatifs métiers du Centre national de la musique (CNM)",
-  "acheteur": "Centre national de la musique",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-10-12T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92769",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-92901": {
-  "id": "26-92901",
-  "objet": "Location de services de communications opérationnelles en métropole (VPN, Internet, Data mobile)",
-  "acheteur": "DSNA DTI",
-  "departements": [
-   "31"
-  ],
-  "parution": "2026-09-27",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92901",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-92858": {
-  "id": "26-92858",
-  "objet": "Maintenance et maintien en conditions opérationnelles du parc de solutions de paiement Elyx des restaurants administratifs gérés par l'Association Action Sociale Finances Restauration (ASFR)",
-  "acheteur": "ASFR - ACTION SOCIALE FINANCES RESTAURATION",
-  "departements": [
-   "75",
-   "77",
-   "78",
-   "91"
-  ],
-  "parution": "2026-09-27",
-  "limite": "2026-11-06T09:59",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-92858",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
   "vu_le": "2026-10-23"
  }
 }
