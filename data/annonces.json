@@ -1,4 +1,19 @@
 {
+ "26-125108": {
+  "id": "26-125108",
+  "objet": "DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3",
+  "acheteur": "SYMADREM : Syndicat Mixte Interrégional d'Aménagement des Digues du Delta du Rhône et de la Mer (13)",
+  "departements": [
+   "13"
+  ],
+  "parution": "2026-12-28",
+  "limite": "2027-02-01T09:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125108",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-28"
+ },
  "26-124855": {
   "id": "26-124855",
   "objet": "Refonte du système d'information Routes et Rivière (SIR) de la Direction des Infrastructures de Mobilité : Gestion des données de la route, gestion des données de la rivière, saisie sur le terrain, pr",
@@ -12699,36 +12714,6 @@
   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93371",
   "type": "Services",
   "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93431": {
-  "id": "26-93431",
-  "objet": "Acquisition et livraison de fournitures et matériels pour le Centre communal d'action sociale de Dzaoudzi/ Relance",
-  "acheteur": "Commune de Dzaoudzi-Labattoir (976)",
-  "departements": [
-   "976"
-  ],
-  "parution": "2026-09-28",
-  "limite": "2026-11-04T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93431",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-93144": {
-  "id": "26-93144",
-  "objet": "Mise à disposition d’une plateforme informatique de gestion de la dette propre et emprunts garantis ainsi que des prestations d’assistance et de formation associées",
-  "acheteur": "Département du Finistère",
-  "departements": [
-   "29"
-  ],
-  "parution": "2026-09-28",
-  "limite": "2026-11-02T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93144",
-  "type": "Fournitures",
-  "procedure": "Procédure Adaptée",
   "categorie": "logiciel",
   "vu_le": "2026-10-23"
  }
