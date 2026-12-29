@@ -1,4 +1,19 @@
 {
+ "26-125089": {
+  "id": "26-125089",
+  "objet": "Réalisation de prestations de tierce maintenance applicative de l’application « Base Centrale des Nomenclatures », pour le compte des ministères de l’éducation nationale et de l’enseignement supérieur",
+  "acheteur": "SG-SAAM-Mission des achats",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-29",
+  "limite": "2027-02-01T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125089",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-29"
+ },
  "26-125108": {
   "id": "26-125108",
   "objet": "DEVELOPPEMENT DU LOGICIEL METIER SIRS DIGUES V3",
@@ -13,6 +28,21 @@
   "procedure": "Procédure Ouverte",
   "categorie": "logiciel",
   "vu_le": "2026-12-28"
+ },
+ "26-125305": {
+  "id": "26-125305",
+  "objet": "Mise à disposition d'une solution en ligne de courtage d'enchères",
+  "acheteur": "Ville de Lyon",
+  "departements": [
+   "69"
+  ],
+  "parution": "2026-12-28",
+  "limite": "2027-01-26T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125305",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-29"
  },
  "26-124855": {
   "id": "26-124855",
@@ -12577,144 +12607,6 @@
   "type": "Services",
   "procedure": "Procédure Ouverte",
   "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-94029": {
-  "id": "26-94029",
-  "objet": "La consultation porte sur la fourniture, la mise en uvre, l'hébergement et la maintenance d'une solution logicielle intégrée de gestion scolaire, périscolaire et extrascolaire",
-  "acheteur": "Ville de Saint-François",
-  "departements": [
-   "971"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-10-23T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94029",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93677": {
-  "id": "26-93677",
-  "objet": "Acquisition d'équipements informatiques",
-  "acheteur": "Groupement Ville de Vence",
-  "departements": [
-   "6"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-10-30T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93677",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-93142": {
-  "id": "26-93142",
-  "objet": "Fourniture de réactifs et consommables ainsi que la maintenance forfaitaire pour l'automate PHADIA CAP 250 et logiciels associés du CHU de la Réunion",
-  "acheteur": "CHU de la Réunion",
-  "departements": [
-   "974"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-11-09T05:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93142",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93227": {
-  "id": "26-93227",
-  "objet": "Marché de fourniture, d'intégration et de maintenance d'un logiciel métier pour la gestion des activités de la SEMRRE",
-  "acheteur": "SEM Réunion Recyclage Environnement",
-  "departements": [
-   "974"
-  ],
-  "parution": "2026-09-29",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93227",
-  "type": "Services",
-  "procedure": "Procédure Dialogue compétitif",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93799": {
-  "id": "26-93799",
-  "objet": "Infrastructure informatique Systèmes et Réseaux et maintenance",
-  "acheteur": "COMMUNE D'ORNEX",
-  "departements": [
-   "1"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-10-22T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93799",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-93234": {
-  "id": "26-93234",
-  "objet": "2026A0277 Acquisition d'un datacenter modulaire et prestations associées",
-  "acheteur": "Département des Alpes Maritimes - Direction des Services Numériques",
-  "departements": [
-   "6"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-11-13T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93234",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-93714": {
-  "id": "26-93714",
-  "objet": "Le présent marché a pour objet : - la mise à disposition d'un outil en ligne de billetterie - les prestations d'accompagnement avec l'assistance au paramétrage, la formation et la documentat",
-  "acheteur": "Université d'Angers",
-  "departements": [
-   "49"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-10-27T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93714",
-  "type": "Services",
-  "procedure": "Procédure Adaptée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-93352": {
-  "id": "26-93352",
-  "objet": "Fourniture de matériels informatiques et prestations associées",
-  "acheteur": "Syndicat mixte SOLURIS (17)",
-  "departements": [
-   "17"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-11-02T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93352",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-93371": {
-  "id": "26-93371",
-  "objet": "Accompagnement à la sécurisation, à la modernisation et à la gouvernance de l'environnement Microsoft 365 de l'association Action Sociale Finance Restauration (ASFR)",
-  "acheteur": "ASFR - ACTION SOCIALE FINANCES RESTAURATION",
-  "departements": [
-   "75",
-   "91",
-   "93",
-   "92"
-  ],
-  "parution": "2026-09-29",
-  "limite": "2026-11-06T09:59",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93371",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
   "vu_le": "2026-10-23"
  }
 }
