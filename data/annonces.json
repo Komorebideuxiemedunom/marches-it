@@ -1,4 +1,49 @@
 {
+ "26-125291": {
+  "id": "26-125291",
+  "objet": "Assistance aux utilisateurs dans les domaines informatique, audiovisuel et téléphonie, maintenance et logistique de matériel informatique pour le secretariat general des MEF",
+  "acheteur": "Service du numérique",
+  "departements": [
+   "75"
+  ],
+  "parution": "2026-12-30",
+  "limite": "2027-02-15T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125291",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-30"
+ },
+ "26-125267": {
+  "id": "26-125267",
+  "objet": "Fourniture et livraison de matériel médical pour les EHPAD et le SAAS du CCAS de Montpellier - Relance",
+  "acheteur": "CCAS de Montpellier",
+  "departements": [
+   "34"
+  ],
+  "parution": "2026-12-30",
+  "limite": "2027-02-08T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125267",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-30"
+ },
+ "26-125488": {
+  "id": "26-125488",
+  "objet": "Hébergement de serveurs, de ressources de stockage, de sauvegardes et services associés – Lot n° 1 : Prestations d’hébergement, de mise à disposition de ressources informatiques et de stockage (hors",
+  "acheteur": "Régie des eaux de Montpellier Méditerranée Métropole",
+  "departements": [
+   "34"
+  ],
+  "parution": "2026-12-30",
+  "limite": "2027-02-01T11:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125488",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-30"
+ },
  "26-125089": {
   "id": "26-125089",
   "objet": "Réalisation de prestations de tierce maintenance applicative de l’application « Base Centrale des Nomenclatures », pour le compte des ministères de l’éducation nationale et de l’enseignement supérieur",
@@ -13,6 +58,21 @@
   "procedure": "Procédure Ouverte",
   "categorie": "web",
   "vu_le": "2026-12-29"
+ },
+ "26-125588": {
+  "id": "26-125588",
+  "objet": "Renouvellement de licences Google Workspace. Il s'agit d'un accord-cadre mono attributaire avec un minimum fixé à 45 000 Euros HT et un maximum fixé à 89 000 Euros HT sur la durée du contrat.",
+  "acheteur": "Communauté d'Agglomération du Pays de Gex",
+  "departements": [
+   "1"
+  ],
+  "parution": "2026-12-29",
+  "limite": "2027-01-25T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125588",
+  "type": "Fournitures",
+  "procedure": "Procédure Adaptée",
+  "categorie": "logiciel",
+  "vu_le": "2026-12-30"
  },
  "26-125108": {
   "id": "26-125108",
@@ -12473,140 +12533,6 @@
   "type": "Services",
   "procedure": "Procédure Ouverte",
   "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-93613": {
-  "id": "26-93613",
-  "objet": "Installation, hébergement et maintenance du progiciel de gestion de la restauration scolaire des lycées de Bourgogne Franche-Comté",
-  "acheteur": "Région Bourgogne Franche-Comté",
-  "departements": [
-   "25",
-   "21",
-   "58",
-   "71",
-   "89",
-   "39",
-   "70",
-   "90"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-09-30T15:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93613",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93857": {
-  "id": "26-93857",
-  "objet": "Acquisition, renouvellement, maintenance et gestion d’abonnements logiciels nécessaires au fonctionnement du système d’information de l’ENAC",
-  "acheteur": "ECOLE NATIONALE DE L'AVIATION CIVILE",
-  "departements": [
-   "31"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-30T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93857",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94454": {
-  "id": "26-94454",
-  "objet": "Marché d'assistance à maître d'ouvrage dans le domaine informatique",
-  "acheteur": "S.D.E.Y.",
-  "departements": [
-   "89"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-23T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94454",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-93437": {
-  "id": "26-93437",
-  "objet": "Fourniture de troncs de collecte IP, d’accès primaires (T2), de groupements d’accès de base (T0) en France métropolitaine, acheminement des communications téléphoniques associées",
-  "acheteur": "Ministère de l'action et des comptes publics - Direction des achats de l’État",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-11-12T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93437",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-93544": {
-  "id": "26-93544",
-  "objet": "Fourniture, mise en oeuvre et maintenance applicative d'une solution pour un Système d'Information Financier",
-  "acheteur": "SA AEROPORT MONTPELLIER MEDITERRANEE",
-  "departements": [
-   "34"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-19T10:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93544",
-  "type": "Fournitures",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-94420": {
-  "id": "26-94420",
-  "objet": "Maintenance et accord de service annuel (ASA) des progiciels ENFOCUS et EX-TENSIS de la Direction de l’information légale et administrative (DILA)",
-  "acheteur": "DSAF.",
-  "departements": [
-   "75",
-   "92",
-   "91",
-   "93",
-   "94",
-   "77",
-   "78",
-   "95"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-30T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94420",
-  "type": "Services",
-  "procedure": "Procédure Adaptée",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94387": {
-  "id": "26-94387",
-  "objet": "Marché public de services pour la réalisation d'une mission de communication numérique et la mise en place d'un dispositif CRM-RGPD (2 lots) pour l'Agence IngénierY'",
-  "acheteur": "IngenierY",
-  "departements": [
-   "78"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-22T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94387",
-  "type": "Services",
-  "procedure": "Procédure Adaptée",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-93480": {
-  "id": "26-93480",
-  "objet": "Gestion technique et opérationnelle liée au câble sous-marin \"Guadeloupe Numérique\"",
-  "acheteur": "Région Guadeloupe",
-  "departements": [
-   "971"
-  ],
-  "parution": "2026-09-30",
-  "limite": "2026-10-20T16:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93480",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
   "vu_le": "2026-10-23"
  }
 }
