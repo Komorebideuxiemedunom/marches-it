@@ -1,4 +1,64 @@
 {
+ "26-125544": {
+  "id": "26-125544",
+  "objet": "Supervision, gestion des usagers, monétique et itinérance des IRVE du réseau MODULO",
+  "acheteur": "MODULO",
+  "departements": [
+   "37"
+  ],
+  "parution": "2026-12-31",
+  "limite": "2027-02-01T12:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125544",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "web",
+  "vu_le": "2026-12-31"
+ },
+ "26-125780": {
+  "id": "26-125780",
+  "objet": "ACQUISITION DE MATERIELS RESEAU",
+  "acheteur": "Commune de Fort de France",
+  "departements": [
+   "972"
+  ],
+  "parution": "2026-12-31",
+  "limite": "2026-11-23T10:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125780",
+  "type": "Fournitures",
+  "procedure": "Procédure Ouverte",
+  "categorie": "materiel",
+  "vu_le": "2026-12-31"
+ },
+ "26-125619": {
+  "id": "26-125619",
+  "objet": "Infogérance Infrastructures et Services techniques des établissements scolaires des Hauts-de-Seine dans le cadre du programme ENC HdS - IIS HdS",
+  "acheteur": "Département des Hauts-de-Seine",
+  "departements": [
+   "92"
+  ],
+  "parution": "2026-12-31",
+  "limite": "2027-02-04T16:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125619",
+  "type": "Services",
+  "procedure": "Procédure Ouverte",
+  "categorie": "infra",
+  "vu_le": "2026-12-31"
+ },
+ "26-125751": {
+  "id": "26-125751",
+  "objet": "MODERNISATION DE L'INFRASTRUCTURE DE VIRTUALISATION DU SYSTÈME D'INFORMATION D'ODYSSI : FOURNITURE, INTÉGRATION, MIGRATION ET MAINTIEN EN CONDITION OPÉRATIONNELLE (MCO)",
+  "acheteur": "Odyssi",
+  "departements": [
+   "972"
+  ],
+  "parution": "2026-12-31",
+  "limite": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125751",
+  "type": "Fournitures",
+  "procedure": "Procédure Négociée",
+  "categorie": "infra",
+  "vu_le": "2026-12-31"
+ },
  "26-125291": {
   "id": "26-125291",
   "objet": "Assistance aux utilisateurs dans les domaines informatique, audiovisuel et téléphonie, maintenance et logistique de matériel informatique pour le secretariat general des MEF",
@@ -43,6 +103,21 @@
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
   "vu_le": "2026-12-30"
+ },
+ "26-125779": {
+  "id": "26-125779",
+  "objet": "Mise en place et gestion des accès WIFI publics et privés des bâtiments intercommunaux de la COMPA",
+  "acheteur": "Cté de Cnes du Pays d'Ancenis",
+  "departements": [
+   "44"
+  ],
+  "parution": "2026-12-30",
+  "limite": "2027-01-22T17:00",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125779",
+  "type": "Services",
+  "procedure": "Procédure Adaptée",
+  "categorie": "telecom",
+  "vu_le": "2026-12-31"
  },
  "26-125089": {
   "id": "26-125089",
@@ -12341,198 +12416,6 @@
   "type": "Services",
   "procedure": "Procédure Ouverte",
   "categorie": "infra",
-  "vu_le": "2026-10-23"
- },
- "26-94941": {
-  "id": "26-94941",
-  "objet": "26mc0291pa - Fourniture, Mise En oeuvre, Hébergement Et Maintenance D'Une Solution Applicative De Publication Des Actes Administratifs Et Prestations Associées",
-  "acheteur": "Toulouse Métropole",
-  "departements": [
-   "31"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-30T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94941",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-94004": {
-  "id": "26-94004",
-  "objet": "Etude d'implantation, fourniture, livraison, installation, mise en service, maintenance d'équipements, matériels, logiciels, prestations en médecine nucléaire pour les CLCC et Etablissement Affiliés.",
-  "acheteur": "UNICANCER ACHATS",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-12-07T11:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94004",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94107": {
-  "id": "26-94107",
-  "objet": "Conception et fourniture d’une solution automatisée intégrant matériels, logiciels, services et processus",
-  "acheteur": "31 CHU",
-  "departements": [
-   "31"
-  ],
-  "parution": "2026-10-01",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94107",
-  "type": "Fournitures",
-  "procedure": "Procédure Dialogue compétitif",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94960": {
-  "id": "26-94960",
-  "objet": "Fourniture et livraison de matériels informatiques, téléphonies et consommables d’impression pour la Commune de Chessy",
-  "acheteur": "Commune de Chessy (77)",
-  "departements": [
-   "77"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-11-03T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94960",
-  "type": "Fournitures",
-  "procedure": "Procédure Ouverte",
-  "categorie": "materiel",
-  "vu_le": "2026-10-23"
- },
- "26-93912": {
-  "id": "26-93912",
-  "objet": "Dispositif de criblage des tiers et filtrage des flux (listes de sanctions, PPE-RCA et presse négative) et mise à disposition d’un fichier listant les codes ISIN d’actifs sanctionnés auprès de la CDC",
-  "acheteur": "CAISSE DES DEPOTS",
-  "departements": [
-   "75"
-  ],
-  "parution": "2026-10-01",
-  "limite": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93912",
-  "type": "Services",
-  "procedure": "Procédure Négociée",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-94633": {
-  "id": "26-94633",
-  "objet": "26PS166 - Fourniture d'un service SIRH en mode SaaS comprenant la mise à disposition d'une plateforme ainsi que les prestations associées.",
-  "acheteur": "Vendée Eau (85)",
-  "departements": [
-   "85"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-11-06T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94633",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94748": {
-  "id": "26-94748",
-  "objet": "Abonnements Et Gestion De Licences Microsoft 365",
-  "acheteur": "Communauté de Communes du Golfe de Saint-Tropez",
-  "departements": [
-   "83"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-22T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94748",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94775": {
-  "id": "26-94775",
-  "objet": "Réalisation de prestations de développement, de maintenance évolutive et d'évolutions techniques de nouvelles fonctionnalités à destination de la plateforme : www.weekend-hautsdefrance.com",
-  "acheteur": "HAUTS-DE-FRANCE TOURISME",
-  "departements": [
-   "80",
-   "59",
-   "60",
-   "62",
-   "2"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-26T10:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94775",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
-  "vu_le": "2026-10-23"
- },
- "26-94122": {
-  "id": "26-94122",
-  "objet": "Achat et mise en oeuvre d'une solution IAM en mode SAAS",
-  "acheteur": "GRANDLYON Métropole",
-  "departements": [
-   "69"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-15T15:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94122",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-94087": {
-  "id": "26-94087",
-  "objet": "Maintenance évolutive des systèmes de téléphonie IP",
-  "acheteur": "Groupement Versailles",
-  "departements": [
-   "78"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-12T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94087",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "telecom",
-  "vu_le": "2026-10-23"
- },
- "26-94751": {
-  "id": "26-94751",
-  "objet": "Acquisition et maintenance d'un logiciel de Dossier Usager Informatisé Dui",
-  "acheteur": "Département du Doubs",
-  "departements": [
-   "25"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-10-29T12:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94751",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "logiciel",
-  "vu_le": "2026-10-23"
- },
- "26-95016": {
-  "id": "26-95016",
-  "objet": "Prestations de conseil, d’assistance technique, de support de proximité et de maintenance de l‘architecture informatique et bureautique du musée d’archéologie nationale de Saint Germain-en-Laye",
-  "acheteur": "Musée d'archéologie nationale et domaine national du château de Saint-Germain-en-Laye",
-  "departements": [
-   "27",
-   "28",
-   "75",
-   "78",
-   "91",
-   "92",
-   "93",
-   "94",
-   "95"
-  ],
-  "parution": "2026-10-01",
-  "limite": "2026-11-03T17:00",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-95016",
-  "type": "Services",
-  "procedure": "Procédure Ouverte",
-  "categorie": "web",
   "vu_le": "2026-10-23"
  }
 }
